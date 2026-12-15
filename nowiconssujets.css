@@ -1,0 +1,96 @@
+/* NAECRA OTHERWHERE — Icônes des sujets
+   The Naecran Code : 11 icônes, aucun JavaScript.
+   Requiert data-topic="{topics_list_box.row.U_VIEW_TOPIC}"
+   sur la div .topicslist-img (template topics_list_box).
+   Remplace le CSS de test The Otherwhere ; conserve le CSS général.
+   Les sujets non ciblés conservent TOPIC_FOLDER_IMG.
+   Les sélecteurs peuvent être remplacés par [data-topic^="/t123-"]
+   après identification des vrais numéros des sujets.
+*/
+
+/* Le Contexte */
+.topicslist-img[data-topic*="-le-contexte"] {
+    --now-topic-color: #C9AE7B;
+    --now-topic-bg: rgba(201, 174, 123, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M12%207v14M3%204h3a6%206%200%200%201%206%203%206%206%200%200%201%206-3h3v15h-4a6%206%200%200%200-5%202%206%206%200%200%200-5-2H3z%22/%3E%3C/svg%3E");
+}
+
+/* Le Règlement */
+.topicslist-img[data-topic*="-le-r"][data-topic*="glement"] {
+    --now-topic-color: #C9AE7B;
+    --now-topic-bg: rgba(201, 174, 123, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M7%203h12a2%202%200%200%201%202%202v2h-4V5a2%202%200%200%200-2-2M7%203a2%202%200%200%200-2%202v12H3v2a2%202%200%200%200%202%202h12a2%202%200%200%200%202-2v-2H7V5a2%202%200%200%200-2-2M10%208h5M10%2012h5%22/%3E%3C/svg%3E");
+}
+
+/* Le Guide du nouvel arrivant */
+.topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"] {
+    --now-topic-color: #C9AE7B;
+    --now-topic-bg: rgba(201, 174, 123, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%229%22/%3E%3Cpath%20d=%22m16%208-2.5%205.5L8%2016l2.5-5.5L16%208Z%22/%3E%3C/svg%3E");
+}
+
+/* The Otherwhere */
+.topicslist-img[data-topic*="-the-otherwhere"] {
+    --now-topic-color: #9D87C6;
+    --now-topic-bg: rgba(157, 135, 198, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M12%203a9%209%200%201%200%209%209A7%207%200%200%201%2012%203Z%22/%3E%3Cpath%20d=%22M19%202v6M16%205h6%22/%3E%3C/svg%3E");
+}
+
+/* The Art of Magic */
+.topicslist-img[data-topic*="-the-art-of-magic"] {
+    --now-topic-color: #C9AE7B;
+    --now-topic-bg: rgba(201, 174, 123, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22m4%2017%2013-13%203%203L7%2020%204%2017ZM14%207l3%203M5%203v4M3%205h4M19%2013v6M16%2016h6%22/%3E%3C/svg%3E");
+}
+
+/* The Haldhöm Academy */
+.topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"] {
+    --now-topic-color: #738EAA;
+    --now-topic-bg: rgba(115, 142, 170, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22m2%2010%2010-6%2010%206-10%206-10-6ZM6%2013v5c4%204%208%204%2012%200v-5M22%2010v6%22/%3E%3C/svg%3E");
+}
+
+/* Seven Houses & The Nohne */
+.topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"] {
+    --now-topic-color: #AB5276;
+    --now-topic-bg: rgba(171, 82, 118, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M12%203c3%202%206%203%209%204v5c0%205-4%208-9%2010-5-2-9-5-9-10V7c3-1%206-2%209-4Z%22/%3E%3C/svg%3E");
+}
+
+/* Living in Dorhaven */
+.topicslist-img[data-topic*="-living-in-dorhaven"] {
+    --now-topic-color: #D4B46C;
+    --now-topic-bg: rgba(212, 180, 108, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M3%2021h18M5%2021V5l7%203v13M12%2010l7%203v8M8%209v2M8%2014v2M15%2014v2%22/%3E%3C/svg%3E");
+}
+
+/* Wonders of Naecra */
+.topicslist-img[data-topic*="-wonders-of-naecra"] {
+    --now-topic-color: #588F77;
+    --now-topic-bg: rgba(88, 143, 119, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M20%203c-3%203-8%201-12%205-4%204-4%209%200%2011%204%202%2010-1%2012-7%201-3%200-6%200-9ZM4%2021c3-5%207-8%2012-11%22/%3E%3C/svg%3E");
+}
+
+/* Beyond the Classroom */
+.topicslist-img[data-topic*="-beyond-the-classroom"] {
+    --now-topic-color: #BA6338;
+    --now-topic-bg: rgba(186, 99, 56, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M9%2018V6l12-3v12M9%2010l12-3%22/%3E%3Cellipse%20cx=%226%22%20cy=%2218%22%20rx=%223%22%20ry=%222.5%22/%3E%3Cellipse%20cx=%2218%22%20cy=%2215%22%20rx=%223%22%20ry=%222.5%22/%3E%3C/svg%3E");
+}
+
+/* Create Your Story */
+.topicslist-img[data-topic*="-create-your-story"] {
+    --now-topic-color: #9AABB5;
+    --now-topic-bg: rgba(154, 171, 181, 0.12);
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22m4%2016%2011-11a2.1%202.1%200%200%201%203%203L7%2019l-4%201%201-4ZM13%207l3%203M11%2020h10%22/%3E%3C/svg%3E");
+}
+
+/* Styles communs — limités aux onze sujets ci-dessus */
+:is(
+    .topicslist-img[data-topic*="-le-contexte"],
+    .topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
+    .topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
+    .topicslist-img[data-topic*="-the-otherwhere"],
+    .topicslist-img[data-topic*="-the-art-of-magic"],
+    .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
+    .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
