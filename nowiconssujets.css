@@ -98,6 +98,41 @@
     .topicslist-img[data-topic*="-wonders-of-naecra"],
     .topicslist-img[data-topic*="-beyond-the-classroom"],
     .topicslist-img[data-topic*="-create-your-story"]
+) {
+    background: var(--now-topic-bg);
+    border-radius: 6px;
+    display: grid;
+    place-items: center;
+}
+
+:is(
+    .topicslist-img[data-topic*="-le-contexte"],
+    .topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
+    .topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
+    .topicslist-img[data-topic*="-the-otherwhere"],
+    .topicslist-img[data-topic*="-the-art-of-magic"],
+    .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
+    .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
+    .topicslist-img[data-topic*="-living-in-dorhaven"],
+    .topicslist-img[data-topic*="-wonders-of-naecra"],
+    .topicslist-img[data-topic*="-beyond-the-classroom"],
+    .topicslist-img[data-topic*="-create-your-story"]
+) img {
+    display: none;
+}
+
+:is(
+    .topicslist-img[data-topic*="-le-contexte"],
+    .topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
+    .topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
+    .topicslist-img[data-topic*="-the-otherwhere"],
+    .topicslist-img[data-topic*="-the-art-of-magic"],
+    .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
+    .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
+    .topicslist-img[data-topic*="-living-in-dorhaven"],
+    .topicslist-img[data-topic*="-wonders-of-naecra"],
+    .topicslist-img[data-topic*="-beyond-the-classroom"],
+    .topicslist-img[data-topic*="-create-your-story"]
 )::before {
     content: "";
     display: block;
