@@ -8,7 +8,7 @@
 }
 
 /* Cache le profil du message */
-.post:has(.msg-admin) .post_profile .post_identity {
+.post:has(.msg-admin) .post_profile, .post_identity {
    display: none;
 }
 
