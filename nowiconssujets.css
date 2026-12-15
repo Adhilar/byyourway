@@ -94,3 +94,16 @@
     .topicslist-img[data-topic*="-the-art-of-magic"],
     .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
     .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
+    .topicslist-img[data-topic*="-living-in-dorhaven"],
+    .topicslist-img[data-topic*="-wonders-of-naecra"],
+    .topicslist-img[data-topic*="-beyond-the-classroom"],
+    .topicslist-img[data-topic*="-create-your-story"]
+)::before {
+    content: "";
+    display: block;
+    width: 19px;
+    height: 19px;
+    background-color: var(--now-topic-color);
+    -webkit-mask: var(--now-topic-mask) center / contain no-repeat;
+    mask: var(--now-topic-mask) center / contain no-repeat;
+}
