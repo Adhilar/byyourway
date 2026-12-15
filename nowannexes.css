@@ -1,0 +1,415 @@
+/* ==================================================
+   NAECRA OTHERWHERE — ANNEXES
+   Version 1.0
+   ================================================== */
+
+
+/* VARIABLES GÉNÉRALES
+----------------------------------------------- */
+
+.msg-admin.now-annexe {
+    --now-surface: var(--light, #f7f7f7);
+    --now-ink: var(--dark, #202020);
+    --now-heading: var(--contrast, #382b2b);
+    --now-trim: var(--accentClrDark, #c5944c);
+    --now-icon: #C9AE7B;
+    --now-gap: 16px;
+
+    box-sizing: border-box;
+    padding-bottom: 15px;
+}
+
+[data-color-scheme="dark"] .msg-admin.now-annexe,
+.msg-admin.now-annexe[data-color-scheme="dark"] {
+    --now-surface: var(--almostDark, #0c0b0b);
+    --now-ink: var(--dark, #c5c5c5);
+    --now-heading: var(--accentClrDark, #b97c21);
+}
+
+.now-annexe *,
+.now-annexe *::before,
+.now-annexe *::after {
+    box-sizing: border-box;
+}
+
+
+/* ENTÊTE DES ANNEXES
+----------------------------------------------- */
+
+.now-annexe .now-head {
+    display: grid;
+    gap: 9px;
+    padding: 15px 10px 0;
+}
+
+.now-annexe .now-head-main {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.now-annexe .title-admin {
+    margin: 0;
+    padding: 0;
+    color: var(--ephost);
+    font-size: var(--large-size, 18px);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.3;
+    min-width: 0;
+}
+
+/* Icône du titre */
+
+.now-annexe .now-head-icon {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 6px;
+    background: rgba(201, 174, 123, .12);
+    color: var(--now-icon);
+}
+
+/* Sous-titre */
+
+.now-annexe .now-head-sub {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    color: var(--ephost);
+}
+
+.now-annexe .now-head-sub subtitle {
+    display: inline-block;
+    margin: 0;
+    padding: 2px 10px;
+    background: var(--accentClrDark);
+    color: var(--neutralDark);
+    border-radius: 4px;
+    font-size: var(--little-size, 12px);
+    font-weight: 600;
+    line-height: 1.35;
+    text-transform: uppercase;
+    flex: 0 1 auto;
+}
+
+/* Filets horizontaux */
+
+.now-annexe .now-head-sub::after,
+.now-annexe .now-section-title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    min-width: 16px;
+    flex: 1 1 0;
+    background: currentColor;
+    opacity: .28;
+}
+
+
+/* CORPS DES ANNEXES
+----------------------------------------------- */
+
+.now-annexe .content-admin {
+    margin: 12px 10px 0;
+    padding: 16px 20px 20px;
+    background: var(--now-surface);
+    color: var(--now-ink);
+    border-radius: 5px;
+    font-size: 13px;
+    line-height: 1.65;
+    text-align: justify;
+    display: flow-root;
+    overflow-wrap: anywhere;
+}
+
+.now-annexe .content-admin p {
+    margin: 0 0 15px;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+}
+
+.now-annexe .content-admin strong {
+    color: inherit;
+    font-weight: 700;
+}
+
+
+/* TITRES DES SECTIONS
+----------------------------------------------- */
+
+.now-annexe .now-section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0 15px;
+    padding: 0;
+    color: var(--now-heading);
+    font-family: inherit;
+    font-weight: 700;
+    font-size: var(--large-size, 18px);
+    line-height: 1.3;
+    text-align: left;
+    text-transform: none;
+    letter-spacing: normal;
+    border: 0;
+    background: transparent;
+}
+
+.now-annexe .now-section-title span {
+    min-width: 0;
+}
+
+
+/* IMAGES ET BANNIÈRES
+----------------------------------------------- */
+
+.now-annexe .now-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 0 0 var(--now-gap);
+}
+
+/* Grande bannière d'introduction */
+
+.now-annexe .now-image.now-hero {
+    aspect-ratio: 21 / 9;
+}
+
+
+/* INTRODUCTION ET ACCROCHES
+----------------------------------------------- */
+
+.now-annexe .now-opening,
+.now-annexe .now-closing {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.now-annexe .now-opening p,
+.now-annexe .now-closing p {
+    text-align: center;
+}
+
+.now-annexe .now-opening .now-hook {
+    color: var(--now-heading);
+    font-size: var(--title-size, 22px);
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 5px;
+}
+
+.now-annexe .now-opening .now-deck {
+    color: var(--ephost);
+    font-weight: 600;
+    margin: 0;
+}
+
+
+/* SYSTÈME DE GRILLES
+----------------------------------------------- */
+
+.now-annexe .now-grid {
+    display: grid;
+    gap: 10px;
+    margin: 0 0 var(--now-gap);
+    align-items: stretch;
+}
+
+/* Grille à deux colonnes */
+
+.now-annexe .now-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Grille à trois colonnes */
+
+.now-annexe .now-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+
+/* CARDS — STRUCTURE GÉNÉRALE
+----------------------------------------------- */
+
+.now-annexe .now-card {
+    --now-card-accent: var(--now-trim);
+
+    min-width: 0;
+    background: var(--rgbback);
+    background: color-mix(
+        in srgb,
+        var(--now-card-accent) 12%,
+        var(--now-surface)
+    );
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.now-annexe .now-card-body {
+    padding: 11px 12px;
+    display: grid;
+    gap: 4px;
+}
+
+.now-annexe .now-card-title {
+    font-weight: 700;
+    color: var(--now-ink);
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+.now-annexe .now-card-caption {
+    color: var(--now-ink);
+    opacity: .85;
+    font-size: var(--little-size, 12px);
+    line-height: 1.4;
+}
+
+/* Cards illustrées */
+
+.now-annexe .now-card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: 0;
+}
+
+/* Cards d'étapes et de processus */
+
+.now-annexe .now-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 13px 8px;
+    text-align: center;
+}
+
+.now-annexe .now-step .now-icon {
+    color: var(--now-card-accent);
+}
+
+
+/* SYSTÈME D'ICÔNES SVG
+----------------------------------------------- */
+
+.now-annexe .now-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 auto;
+    background: currentColor;
+
+    -webkit-mask: var(--now-mask) center / contain no-repeat;
+    mask: var(--now-mask) center / contain no-repeat;
+}
+
+.now-annexe .now-head-icon .now-icon {
+    width: 19px;
+    height: 19px;
+}
+
+/* Livre — Le Contexte */
+
+.now-annexe [data-now-icon="book"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14M3 4h3a6 6 0 0 1 6 3 6 6 0 0 1 6-3h3v15h-4a6 6 0 0 0-5 2 6 6 0 0 0-5-2H3z'/%3E%3C/svg%3E");
+}
+
+/* Étincelles — L'Éveil */
+
+.now-annexe [data-now-icon="sparkles"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3ZM5 3v4M3 5h4M19 17v4M17 19h4'/%3E%3C/svg%3E");
+}
+
+/* Lune — Le Rêve */
+
+.now-annexe [data-now-icon="moon"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3Z'/%3E%3Cpath d='M19 2v6M16 5h6'/%3E%3C/svg%3E");
+}
+
+/* Porte — Le Passage */
+
+.now-annexe [data-now-icon="door"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21h18M6 21V3h12v18M6 3l9 3v15l-9-2M12 12h.01'/%3E%3C/svg%3E");
+}
+
+
+/* CONCLUSION ET SIGNATURE
+----------------------------------------------- */
+
+.now-annexe .now-closing {
+    border-top: 1px solid var(--now-trim);
+    padding: 20px 4px 0;
+    margin-bottom: 0;
+}
+
+.now-annexe .now-closing .now-icon {
+    color: var(--now-heading);
+    margin-bottom: 12px;
+}
+
+.now-annexe .now-closing .now-brand {
+    color: var(--now-heading);
+    font-size: var(--title-size, 22px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 15px 0 3px;
+}
+
+.now-annexe .now-closing .now-signature {
+    color: var(--ephost);
+    font-style: italic;
+    margin: 0;
+}
+
+
+/* RESPONSIVE
+----------------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .now-annexe .content-admin {
+        padding: 12px 12px 16px;
+        text-align: left;
+    }
+
+    .now-annexe .now-grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .now-annexe .now-section-title {
+        font-size: 17px;
+        gap: 8px;
+    }
+
+    .now-annexe .title-admin {
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+
+}
+
+@media (max-width: 390px) {
+
+    .now-annexe .now-grid-3 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
