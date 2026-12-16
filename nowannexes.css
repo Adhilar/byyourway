@@ -3154,3 +3154,520 @@
 .houses [data-now-icon="house-calendar"] {
     --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.55' stroke-linecap='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M7 2v6m10-6v6M3 10h18'/%3E%3C/svg%3E");
 }
+
+
+/* ==================================================
+   LIVING IN DORHAVEN
+   ================================================== */
+
+/* Couleurs */
+
+.dorhaven,
+.dorhaven [data-d-tone="gold"] {
+    --d-color: #c9ae7b;
+}
+
+.dorhaven [data-d-tone="violet"] { --d-color: #b0a0d2; }
+.dorhaven [data-d-tone="blue"] { --d-color: #8ba9bd; }
+.dorhaven [data-d-tone="green"] { --d-color: #a9bda6; }
+.dorhaven [data-d-tone="amber"] { --d-color: #e1ac91; }
+.dorhaven [data-d-tone="teal"] { --d-color: #85b9b1; }
+.dorhaven [data-d-tone="rose"] { --d-color: #d39bad; }
+
+.dorhaven,
+.dorhaven [data-d-tone] {
+    --d-ink: color-mix(in srgb, var(--d-color) 45%, #202020);
+}
+
+[data-color-scheme="dark"] .dorhaven,
+[data-color-scheme="dark"] .dorhaven [data-d-tone] {
+    --d-ink: var(--d-color);
+}
+
+.dorhaven .now-section-title {
+    margin-top: 35px;
+    align-items: center;
+}
+
+/* Index */
+
+.dorhaven .d-index {
+    display: grid;
+    gap: 10px;
+}
+
+.dorhaven .d-index-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    background: color-mix(in srgb, var(--d-color) 8%, var(--now-surface));
+    color: var(--d-ink);
+    transition: background .2s;
+}
+
+.dorhaven .d-index-link:hover {
+    background: color-mix(in srgb, var(--d-color) 17%, var(--now-surface));
+}
+
+.dorhaven .d-index-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    border-radius: 5px;
+    background: color-mix(in srgb, var(--d-color) 12%, transparent);
+}
+
+.dorhaven .d-index-icon .now-icon {
+    width: 23px;
+    height: 23px;
+}
+
+.dorhaven .d-index-text {
+    display: grid;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.dorhaven .d-index-text strong {
+    color: var(--d-ink);
+    font-size: 14px;
+}
+
+.dorhaven .d-index-text small {
+    color: var(--now-ink);
+    font-size: 12px;
+}
+
+.dorhaven .d-arrow .now-icon {
+    width: 19px;
+    height: 19px;
+}
+
+/* Illustrations */
+
+.dorhaven .d-illustration {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3/1;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 16px 0;
+}
+
+.dorhaven .d-city-hero {
+    margin-top: 0;
+}
+
+.dorhaven .d-device-img {
+    margin: 10px 0 13px;
+}
+
+/* Cards génériques */
+
+.dorhaven .d-grid {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 16px;
+    align-items: stretch;
+}
+
+.dorhaven .d-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dorhaven .d-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dorhaven .d-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px 14px;
+    border-radius: 5px;
+    background: color-mix(in srgb, var(--d-color) 10%, var(--now-surface));
+    text-align: left;
+    min-width: 0;
+}
+
+.dorhaven .d-card .d-icon {
+    display: block;
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    color: var(--d-ink);
+}
+
+.dorhaven .d-card .d-icon .now-icon {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.dorhaven .d-card .d-text {
+    min-width: 0;
+    flex: 1;
+}
+
+.dorhaven .d-card strong {
+    display: block;
+    line-height: 1.35;
+    color: var(--d-ink);
+    font-size: 14px;
+}
+
+.dorhaven .d-card small {
+    display: block;
+    font-size: 12px;
+    color: var(--d-ink);
+    opacity: .86;
+    margin-top: 3px;
+}
+
+.now-annexe.dorhaven .d-card p {
+    margin: 5px 0 0;
+    line-height: 1.55;
+}
+
+.dorhaven .d-grid-3 .d-card {
+    display: block;
+}
+
+.dorhaven .d-grid-3 .d-icon {
+    margin-bottom: 8px;
+}
+
+/* Informations générales sur Dorhaven */
+
+.dorhaven .d-city-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 17px;
+}
+
+.dorhaven .d-city-facts > div {
+    display: grid;
+    align-content: start;
+    justify-items: center;
+    text-align: center;
+    padding: 16px 10px;
+    background: color-mix(in srgb, #c9ae7b 10%, var(--now-surface));
+    border-radius: 5px;
+    gap: 5px;
+}
+
+.dorhaven .d-city-facts .d-icon {
+    color: var(--d-ink);
+    width: 24px;
+    height: 24px;
+}
+
+.dorhaven .d-city-facts .now-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.dorhaven .d-city-facts strong {
+    font-size: 19px;
+    line-height: 1.3;
+    color: var(--d-ink);
+}
+
+.dorhaven .d-city-facts small {
+    font-size: 12px;
+}
+
+/* Institutions */
+
+.dorhaven .d-institution-list {
+    display: grid;
+    gap: 10px;
+}
+
+.dorhaven .d-institution-list .d-card {
+    padding: 15px;
+}
+
+.dorhaven .d-institution-list .d-icon {
+    width: 30px;
+    height: 30px;
+    flex: 0 0 30px;
+}
+
+.dorhaven .d-institution-list .d-card strong {
+    font-size: 15px;
+}
+
+.dorhaven .d-institution-list .d-card small {
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin-top: 3px;
+}
+
+/* Notes et compléments */
+
+.dorhaven .d-note {
+    margin: 16px 0;
+}
+
+.dorhaven .d-note .d-card {
+    background: color-mix(in srgb, var(--d-color) 6%, var(--now-surface));
+    border-left: 2px solid color-mix(in srgb, var(--d-ink) 55%, transparent);
+}
+
+/* Comparatif Shift et téléportation */
+
+.dorhaven .d-compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.dorhaven .d-compare .d-card {
+    display: block;
+}
+
+.dorhaven .d-compare .d-icon {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Le Nae */
+
+.dorhaven .d-currency {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    background: linear-gradient(110deg, #291f13, #16181b);
+    border: 1px solid #54452c;
+    padding: 18px;
+    border-radius: 6px;
+    color: #c9ae7b;
+    margin-bottom: 11px;
+}
+
+.dorhaven .d-currency .d-icon {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border: 1px solid #6e5c3a;
+    border-radius: 50%;
+    background: #ffffff07;
+}
+
+.dorhaven .d-currency .now-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.dorhaven .d-currency strong {
+    display: block;
+    color: #e0c596;
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+.dorhaven .d-currency small {
+    color: #d4c6ab;
+    font-size: 13px;
+}
+
+/* Le Llogin */
+
+.dorhaven .d-device {
+    padding: 15px;
+    background: color-mix(in srgb, #8ba9bd 12%, var(--now-surface));
+    border-radius: 6px;
+    border: 1px solid color-mix(in srgb, #8ba9bd 30%, var(--now-surface));
+    --d-color: #8ba9bd;
+    --d-ink: #405e72;
+}
+
+[data-color-scheme="dark"] .dorhaven .d-device {
+    --d-ink: #8ba9bd;
+    background: #202326;
+    border-color: #39464d;
+}
+
+.dorhaven .d-device-head {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    margin-bottom: 12px;
+    color: var(--d-ink);
+    text-align: left;
+}
+
+.dorhaven .d-device-head .d-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    background: #8ba9bd18;
+    border-radius: 6px;
+}
+
+.dorhaven .d-device-head .now-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.dorhaven .d-device-head strong {
+    display: block;
+    font-size: 18px;
+    color: var(--d-ink);
+}
+
+.dorhaven .d-device-head small {
+    font-size: 12px;
+}
+
+.now-annexe.dorhaven .d-device p:last-child {
+    margin-bottom: 0;
+}
+
+.dorhaven .d-device-flow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr);
+    align-items: center;
+    gap: 9px;
+    text-align: center;
+    margin: 10px 0 15px;
+}
+
+.dorhaven .d-device-flow > div {
+    padding: 10px;
+    border-radius: 4px;
+    background: var(--now-surface);
+    color: var(--d-ink);
+}
+
+[data-color-scheme="dark"] .dorhaven .d-device-flow > div {
+    background: #111719;
+    color: #b8cdd4;
+}
+
+.dorhaven .d-device-flow > span {
+    display: grid;
+    place-items: center;
+    color: var(--d-ink);
+}
+
+.dorhaven .d-device-flow .now-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Conclusion : l'effet du lien reste géré par now-next-link */
+
+.dorhaven .now-closing {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.dorhaven .d-closing-icon {
+    color: var(--now-heading);
+    display: inline-block;
+    margin-bottom: 9px;
+}
+
+.dorhaven .d-closing-icon .now-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 580px) {
+    .dorhaven .d-grid-2,
+    .dorhaven .d-grid-3,
+    .dorhaven .d-compare,
+    .dorhaven .d-city-facts {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dorhaven .d-grid-3 .d-card {
+        display: flex;
+    }
+
+    .dorhaven .d-grid-3 .d-icon {
+        margin: 0;
+    }
+
+    .dorhaven .d-device-flow {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dorhaven .d-device-flow > span {
+        transform: rotate(90deg);
+    }
+
+    .dorhaven .d-illustration {
+        aspect-ratio: 2/1;
+    }
+}
+
+/* LIVING IN DORHAVEN — Pictogrammes */
+
+.dorhaven [data-now-icon="dorhaven-briefcase"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='7' width='18' height='14' rx='2'/%3E%3Cpath d='M8 7V3h8v4M3 13h18M10 13v2h4v-2'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-card"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='5' width='20' height='14' rx='2'/%3E%3Cpath d='M2 10h20M5 15h4'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-chevron"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-city"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 21h20M4 21V8h7v13M11 21V3h6v18m0-9h3v9M6 11h2m-2 4h2m5-8h2m-2 4h2m-2 4h2'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-clock"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-coffee"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9h13v5a6 6 0 0 1-6 6 7 7 0 0 1-7-6zM17 10h2a3 3 0 0 1 0 6h-2M3 22h18M8 2v4m5-4v4'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-coins"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='9' cy='7' rx='6' ry='3'/%3E%3Cpath d='M3 7v5c0 2 12 2 12 0V7M3 12v5c0 2 12 2 12 0v-5m0-4c4 0 6 1 6 3v7c0 2-4 3-7 3'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-flask"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3h6m-5 0v7L4 20h16l-6-10V3M7 15h10'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-globe"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cellipse cx='12' cy='12' rx='4.5' ry='10'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-graduation"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 9 10-5 10 5-10 5zM6 11v6c3 3 9 3 12 0v-6m4-2v7'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-home"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 11 10-8 10 8M5 9v12h14V9M10 21v-7h4v7'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-landmark"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 9 10-6 10 6H2m2 12h16M6 11v7m6-7v7m6-7v7'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-language"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5h12M9 2v3M5 5c0 7 5 9 10 12M13 5c0 7-5 9-10 12m11 4 4-10 4 10m-6-4h4'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-medical"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4h18v16H3zM12 8v8m-4-4h8'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-music"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18V5l12-2v13M9 18a3 3 0 1 1-3-3h3m12 1a3 3 0 1 1-3-3h3M9 9l12-2'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-people"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='7' r='3'/%3E%3Cpath d='M2 21v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 4 5v2'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-plane"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 16 20-12-8 18-3-8-9 2zM11 14l11-10'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-scale"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v18M6 21h12M3 7h18M6 7l-4 8h8zM18 7l-4 8h8z'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-shield"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3 21 6v6c0 4-3 7-9 10-6-3-9-6-9-10V6z'/%3E%3Cpath d='m8 12 3 3 5-6'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-ship"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13h18l-4 6H7zM8 13V5h8v8m-4-8V2M2 22q3-2 6 0t6 0t6 0'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-spark"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 2 2 7 7 3-7 2-2 8-2-8-7-2 7-3zM4 2v4m-2-2h4'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-tram"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='3' width='14' height='15' rx='3'/%3E%3Cpath d='M5 11h14m-7-8v8M8 21l2-3m6 3-2-3M8 15h.01M16 15h.01'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-wallet"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 8V5H5a2 2 0 0 0-2 2v12h18V8H5a1.5 1.5 0 0 1 0-3m16 7h-6v4h6m-3-2h.01'/%3E%3C/svg%3E");}
+
+.dorhaven [data-now-icon="dorhaven-waves"]{--now-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 6q3-3 6 0t6 0t6 0M2 12q3-3 6 0t6 0t6 0M2 18q3-3 6 0t6 0t6 0'/%3E%3C/svg%3E");}
+
+
