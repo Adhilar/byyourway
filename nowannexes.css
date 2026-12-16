@@ -2105,6 +2105,13 @@
     }
 }
 
+/* Alignement des listes — Les limites de la Magie */
+
+#now-art-limites .now-family > ul {
+    margin: 0;
+    padding-left: 32px;
+}
+
 
 /* =========================================
    NOW — THE ART OF MAGIC
