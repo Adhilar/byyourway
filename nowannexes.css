@@ -2052,15 +2052,6 @@
 
 /* Navigation : récupération des couleurs de chaque entrée */
 
-.now-annexe.now-magic .now-index-symbol {
-    color: var(--art-ink);
-    background: color-mix(
-        in srgb,
-        var(--art-color) 15%,
-        var(--now-surface)
-    );
-}
-
 .now-annexe.now-magic .now-index-link {
     text-decoration: none;
 }
