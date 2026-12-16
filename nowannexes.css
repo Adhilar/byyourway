@@ -3047,12 +3047,6 @@
     text-align: center;
 }
 
-.houses .now-closing .now-brand {
-    display: block;
-    font-style: italic;
-    text-decoration: none;
-}
-
 /* Adaptation mobile */
 
 @media (max-width: 550px) {
