@@ -981,3 +981,683 @@
     }
 
 }
+
+
+/* ==========================================
+   NOW — COMPOSANTS EXPLORE NAECRA
+   The Otherwhere & prochaines annexes
+   ========================================== */
+
+/* ===== COULEURS DES COMPOSANTS ===== */
+
+.now-annexe [data-now-tone="violet"] {
+    --now-tone: #70518f;
+}
+
+.now-annexe [data-now-tone="blue"] {
+    --now-tone: #486c85;
+}
+
+.now-annexe [data-now-tone="gold"] {
+    --now-tone: #876b35;
+}
+
+.now-annexe [data-now-tone="green"] {
+    --now-tone: #427a65;
+}
+
+.now-annexe [data-now-tone="rose"] {
+    --now-tone: #a0506c;
+}
+
+.now-annexe [data-now-tone="neutral"] {
+    --now-tone: var(--now-ink);
+}
+
+/* Couleurs en thème sombre */
+
+[data-color-scheme="dark"] .now-annexe [data-now-tone="violet"] {
+    --now-tone: #b0a0d2;
+}
+
+[data-color-scheme="dark"] .now-annexe [data-now-tone="blue"] {
+    --now-tone: #8ba9bd;
+}
+
+[data-color-scheme="dark"] .now-annexe [data-now-tone="gold"] {
+    --now-tone: #c9ae7b;
+}
+
+[data-color-scheme="dark"] .now-annexe [data-now-tone="green"] {
+    --now-tone: #86b5a4;
+}
+
+[data-color-scheme="dark"] .now-annexe [data-now-tone="rose"] {
+    --now-tone: #ce8a9e;
+}
+
+
+/* ===== CARDS COLORÉES ===== */
+
+.now-annexe .now-card[data-now-tone] {
+    --now-card-accent: var(--now-tone);
+}
+
+.now-annexe .now-card[data-now-tone] .now-card-title {
+    color: var(--now-tone);
+}
+
+.now-annexe .now-card-subtitle {
+    display: block;
+    color: var(--now-tone, var(--now-heading));
+    font-size: var(--little-size, 12px);
+    line-height: 1.4;
+}
+
+.now-annexe .now-card-text {
+    color: var(--now-ink);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.now-annexe .now-step[data-now-tone] {
+    padding: 16px 12px;
+}
+
+.now-annexe .now-head-icon[data-now-tone] {
+    color: var(--now-tone);
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 12%,
+        transparent
+    );
+}
+
+
+/* ===== TITRE DE SECTION EN OUVERTURE ===== */
+
+.now-annexe .content-admin > .now-section-title:first-child {
+    margin-top: 0;
+}
+
+
+/* ===== INDEX CLIQUABLE ===== */
+
+.now-annexe .now-index-list {
+    display: grid;
+    gap: 12px;
+}
+
+.now-annexe .now-index-link {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 18px;
+    align-items: center;
+    gap: 13px;
+    padding: 14px;
+    border-radius: 6px;
+    background: var(--rgbback);
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 9%,
+        var(--now-surface)
+    );
+    border: 1px solid transparent;
+    text-decoration: none;
+    color: var(--now-ink);
+    text-align: left;
+    transition:
+        background .2s ease,
+        border-color .2s ease;
+}
+
+.now-annexe .now-index-link:hover,
+.now-annexe .now-index-link:focus-visible {
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 17%,
+        var(--now-surface)
+    );
+    border-color: var(--now-tone);
+    text-decoration: none;
+}
+
+.now-annexe .now-index-symbol {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 5px;
+    color: var(--now-tone);
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 12%,
+        transparent
+    );
+}
+
+.now-annexe .now-index-text {
+    display: grid;
+    gap: 5px;
+    min-width: 0;
+}
+
+.now-annexe .now-index-title {
+    color: var(--now-tone);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.now-annexe .now-index-description {
+    color: var(--now-ink);
+    font-size: var(--little-size, 12px);
+    line-height: 1.5;
+    opacity: .85;
+}
+
+.now-annexe .now-index-arrow {
+    width: 17px;
+    height: 17px;
+    color: var(--now-tone);
+}
+
+.now-annexe[id] {
+    scroll-margin-top: 85px;
+}
+
+
+/* ===== BLOC IMAGE + TEXTE ===== */
+
+.now-annexe .now-illustrated {
+    display: grid;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    margin: 0 0 var(--now-gap);
+}
+
+.now-annexe .now-illustrated-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 0;
+}
+
+.now-annexe .now-illustrated-text {
+    min-width: 0;
+}
+
+.now-annexe .now-illustrated-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* Version avec illustration à droite */
+
+.now-annexe .now-illustrated--reverse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+}
+
+.now-annexe .now-illustrated--reverse .now-illustrated-image {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.now-annexe .now-illustrated--reverse .now-illustrated-text {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+
+/* ===== ENCADRÉS INFORMATIFS ===== */
+
+.now-annexe .now-info {
+    margin: 16px 0;
+    padding: 14px;
+    border-radius: 5px;
+    background: var(--rgbback);
+    background: color-mix(
+        in srgb,
+        var(--now-tone, var(--now-trim)) 7%,
+        var(--now-surface)
+    );
+    text-align: left;
+}
+
+.now-annexe .now-info-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--now-tone, var(--now-heading));
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.now-annexe .now-info-title .now-icon {
+    width: 17px;
+    height: 17px;
+}
+
+.now-annexe .now-info p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ===== CONVERGENCE & FLÈCHES ===== */
+
+.now-annexe .now-flow-arrow {
+    display: flex;
+    justify-content: center;
+    color: var(--now-heading);
+    margin: 15px 0;
+}
+
+.now-annexe .now-flow-arrow .now-icon {
+    width: 17px;
+    height: 17px;
+}
+
+.now-annexe .now-flow-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 17px;
+    border-radius: 5px;
+    color: var(--now-tone, var(--now-heading));
+    background: color-mix(
+        in srgb,
+        var(--now-tone, var(--now-trim)) 8%,
+        var(--now-surface)
+    );
+    font-weight: 700;
+    text-align: center;
+}
+
+
+/* ===== FRISE CHRONOLOGIQUE ===== */
+
+.now-annexe .now-timeline {
+    display: grid;
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.now-annexe .now-timeline-item {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    align-items: start;
+    gap: 13px;
+    position: relative;
+}
+
+.now-annexe .now-timeline-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    top: 38px;
+    bottom: -14px;
+    left: 18px;
+    background: var(--now-trim);
+    opacity: .35;
+}
+
+.now-annexe .now-timeline-icon {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    color: var(--now-tone);
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 12%,
+        var(--now-surface)
+    );
+}
+
+.now-annexe .now-timeline-content {
+    padding: 13px 15px;
+    border-radius: 5px;
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 8%,
+        var(--now-surface)
+    );
+    text-align: left;
+}
+
+.now-annexe .now-timeline-title {
+    display: block;
+    color: var(--now-tone);
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+
+/* ===== INDICATEURS CHIFFRÉS ===== */
+
+.now-annexe .now-metric {
+    display: block;
+    color: var(--now-tone);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+
+/* ===== LISTES DANS LES CARDS ===== */
+
+.now-annexe .now-card-list {
+    margin: 10px 0 0;
+    padding-left: 16px;
+    color: var(--now-ink);
+    line-height: 1.6;
+}
+
+.now-annexe .now-card-list li {
+    margin: 0 0 7px;
+    padding: 0;
+}
+
+.now-annexe .now-card-list li:last-child {
+    margin-bottom: 0;
+}
+
+.now-annexe .now-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--now-tone, var(--now-heading));
+    font-weight: 700;
+}
+
+.now-annexe .now-card-heading .now-icon {
+    width: 19px;
+    height: 19px;
+}
+
+
+/* ===== COURBE QUALITATIVE ===== */
+
+.now-annexe .now-curve {
+    padding: 18px 15px 12px;
+    margin: 16px 0;
+    border-radius: 6px;
+    background: color-mix(
+        in srgb,
+        var(--now-tone) 8%,
+        var(--now-surface)
+    );
+    text-align: left;
+}
+
+.now-annexe .now-curve-title {
+    color: var(--now-tone);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.now-annexe .now-curve-plot {
+    position: relative;
+    height: 125px;
+    margin-top: 8px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--now-trim);
+    border-left: 1px solid var(--now-trim);
+}
+
+.now-annexe .now-curve-limit {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 13px;
+    border-top: 1px dashed var(--now-trim);
+}
+
+.now-annexe .now-curve-line {
+    position: absolute;
+    inset: 22px 8px 6px;
+    background: var(--now-tone);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100' preserveAspectRatio='none'%3E%3Cpath d='M2 96 C45 90 63 54 105 35 S200 8 298 4' fill='none' stroke='black' stroke-width='2.4' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100' preserveAspectRatio='none'%3E%3Cpath d='M2 96 C45 90 63 54 105 35 S200 8 298 4' fill='none' stroke='black' stroke-width='2.4' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+.now-annexe .now-curve-label {
+    color: var(--now-ink);
+    font-size: 11px;
+    opacity: .85;
+    text-align: right;
+}
+
+.now-annexe .now-curve-axis {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 9px;
+    color: var(--now-tone);
+    font-size: 11px;
+}
+
+.now-annexe .now-curve-caption {
+    text-align: center;
+    color: var(--now-ink);
+    opacity: .75;
+    font-size: 11px;
+    margin-top: 14px;
+}
+
+
+/* ===== TRANSITION VERS UNE AUTRE ANNEXE ===== */
+
+.now-annexe .now-closing .now-next-link {
+    display: inline-block;
+    margin: 4px 0 0;
+    color: var(--now-heading);
+    font-size: var(--title-size, 22px);
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.now-annexe .now-closing .now-next-link:hover,
+.now-annexe .now-closing .now-next-link:focus-visible {
+    color: var(--now-ink);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* ===== NOUVEAUX PICTOGRAMMES =====
+   L'icône "moon" existante reste réservée
+   au croissant de lune avec étoile.
+   ======================================= */
+
+/* Globe */
+
+.now-annexe [data-now-icon="ow-globe"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='9'/%3E%3Cpath d='M3 12h18'/%3E%3C/svg%3E");
+}
+
+/* Croissant de lune simple */
+
+.now-annexe [data-now-icon="ow-moon"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.9 13.35A9 9 0 1 1 10.65 3.1a7 7 0 0 0 10.25 10.25Z'/%3E%3C/svg%3E");
+}
+
+/* Communications */
+
+.now-annexe [data-now-icon="ow-messages"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 9a2 2 0 0 1 2 2v4l4 4v-4a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M2 6a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H8l-5 4v-5a3 3 0 0 1-1-2Z'/%3E%3C/svg%3E");
+}
+
+/* Chevron */
+
+.now-annexe [data-now-icon="ow-chevron"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E");
+}
+
+/* Population */
+
+.now-annexe [data-now-icon="ow-users"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='7' r='3'/%3E%3Cpath d='M2 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3M16 4a3 3 0 0 1 0 6M22 21v-3a5 5 0 0 0-4-4.9'/%3E%3C/svg%3E");
+}
+
+.now-annexe [data-now-icon="ow-person"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='7' r='4'/%3E%3Cpath d='M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2'/%3E%3C/svg%3E");
+}
+
+/* Magie */
+
+.now-annexe [data-now-icon="ow-wand"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 21 3-1 14-14-3-3L3 17Z M12 8l4 4M5 2v6M2 5h6M20 14v6M17 17h6'/%3E%3C/svg%3E");
+}
+
+/* Mystère / information */
+
+.now-annexe [data-now-icon="ow-help"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4M12 17h.01'/%3E%3C/svg%3E");
+}
+
+/* Génétique */
+
+.now-annexe [data-now-icon="ow-dna"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 3c12 0 4 18 16 18M20 3C8 3 16 21 4 21M7 4l4 4M13 16l4 4M7 20l4-4M13 8l4-4M8 12h8'/%3E%3C/svg%3E");
+}
+
+/* Physiologie */
+
+.now-annexe [data-now-icon="ow-activity"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='3'/%3E%3Cpath d='M3 12h4l3-5 4 10 3-5h4'/%3E%3C/svg%3E");
+}
+
+/* Émotion */
+
+.now-annexe [data-now-icon="ow-heart"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8ZM3 11h5l2-4 4 8 2-4h5'/%3E%3C/svg%3E");
+}
+
+/* Flèche vers le bas */
+
+.now-annexe [data-now-icon="ow-down"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v17m-6-6 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+/* Soleil */
+
+.now-annexe [data-now-icon="ow-sun"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2'/%3E%3C/svg%3E");
+}
+
+/* Sommeil ordinaire */
+
+.now-annexe [data-now-icon="ow-bed"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 20v-9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9M3 17h18M5 9V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M12 4v5'/%3E%3C/svg%3E");
+}
+
+/* Calendrier */
+
+.now-annexe [data-now-icon="ow-calendar"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M7 3v4m10-4v4M3 10h18'/%3E%3Ccircle cx='12' cy='15.5' r='3'/%3E%3Cpath d='M12 14v2l1 1'/%3E%3C/svg%3E");
+}
+
+/* Sablier */
+
+.now-annexe [data-now-icon="ow-hourglass"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12M6 21h12M8 3v3c0 3 4 4 4 6s-4 3-4 6v3M16 3v3c0 3-4 4-4 6s4 3 4 6v3'/%3E%3C/svg%3E");
+}
+
+/* Accès */
+
+.now-annexe [data-now-icon="ow-key"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3a6 6 0 0 0-5.5 8.4L3 18v3h3l2-2v-2h2l2.6-2.6A6 6 0 1 0 15 3Z'/%3E%3Ccircle cx='16' cy='8' r='1'/%3E%3C/svg%3E");
+}
+
+/* Forfait et coût */
+
+.now-annexe [data-now-icon="ow-wallet"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 8V5H6a3 3 0 0 0 0 6h15v9H6a3 3 0 0 1-3-3V8M21 13h-5a2 2 0 0 0 0 4h5'/%3E%3C/svg%3E");
+}
+
+/* Surveillance */
+
+.now-annexe [data-now-icon="ow-eye"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E");
+}
+
+/* Accessible */
+
+.now-annexe [data-now-icon="ow-check"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m8 12 3 3 5-6'/%3E%3C/svg%3E");
+}
+
+/* Inaccessible */
+
+.now-annexe [data-now-icon="ow-cross"] {
+    --now-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m9 9 6 6m0-6-6 6'/%3E%3C/svg%3E");
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+
+    .now-annexe .now-illustrated,
+    .now-annexe .now-illustrated--reverse {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .now-annexe .now-illustrated--reverse .now-illustrated-image,
+    .now-annexe .now-illustrated--reverse .now-illustrated-text {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .now-annexe .now-illustrated-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .now-annexe .now-index-link {
+        grid-template-columns: 36px minmax(0, 1fr) 14px;
+        gap: 9px;
+        padding: 11px;
+    }
+
+    .now-annexe .now-index-symbol {
+        width: 36px;
+        height: 36px;
+    }
+
+    .now-annexe .now-index-title {
+        font-size: 13px;
+    }
+
+    .now-annexe .now-timeline-item {
+        grid-template-columns: 32px minmax(0, 1fr);
+        gap: 9px;
+    }
+
+    .now-annexe .now-timeline-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .now-annexe .now-timeline-item:not(:last-child)::before {
+        top: 32px;
+        left: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .now-annexe .now-index-link,
+    .now-annexe .now-next-link {
+        transition: none;
+    }
+}
