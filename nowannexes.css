@@ -2668,15 +2668,15 @@
 .houses[data-house="indei"],
 .houses [data-house="indei"] {
     --h-primary: #772A49;
-    --h-accent: #E9C5A0;
+    --h-accent: #E8ABC2;
     --h-third: #F6EBE4;
 }
 
 .houses[data-house="frate"],
 .houses [data-house="frate"] {
     --h-primary: #263B54;
-    --h-accent: #C9AE7B;
-    --h-third: #E7DDD0;
+    --h-accent: #B2CBE3;
+    --h-third: #C9AE7B;
 }
 
 .houses[data-house="reve"],
@@ -2696,8 +2696,8 @@
 .houses[data-house="aven"],
 .houses [data-house="aven"] {
     --h-primary: #315D50;
-    --h-accent: #E0C596;
-    --h-third: #A9BDA6;
+    --h-accent: #A9BDA6;
+    --h-third: #E0C596;
 }
 
 .houses[data-house="epici"],
