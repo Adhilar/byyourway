@@ -152,14 +152,7 @@ subtitle {
     color: var(--ephost);
 }
 
-/***************** BALISE CODE COLORISÉ **************/
-.hljs {
-    display: block;
-    overflow-x: auto;
-    background: black;
-    color: #eaeaea;
-    padding: 20px;
-}
+/***************** font awesome 5 **************/
 
 .fa, .far, .fas {
     font-family: "Font Awesome 5 Free";
