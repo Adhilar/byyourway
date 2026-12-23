@@ -51,15 +51,125 @@ color: #7aa6da;
 color: #c397d8;
 }
 .hljs {
-display: block;
-overflow-x: auto;
-background: black;
-color: #eaeaea;
-padding: 0.5em;
+    color: #eaeaea;
 }
 .hljs-emphasis {
 font-style: italic;
 }
 .hljs-strong {
 font-weight: bold;
+}
+
+
+/* =========================================
+   NOW — BALISE CODE
+   ========================================= */
+
+/* Conteneur principal */
+
+.post_message #codeBox {
+    display: block;
+    position: relative;
+    width: 90%;
+    max-width: 100%;
+    margin: 15px auto;
+    padding-top: 36px;
+    box-sizing: border-box;
+}
+
+/* Intitulé natif */
+
+.post_message #codeBox > dt {
+    display: none;
+}
+
+/* Encadrement du bloc */
+
+.post_message #codeBox > dd {
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    background: var(--lighter);
+    border: 3px solid var(--neutralDark);
+    border-radius: 5px;
+    overflow: visible;
+    box-sizing: border-box;
+}
+
+/* Contenu et défilement */
+
+.post_message #codeBox > dd > code {
+    display: block;
+    width: 100%;
+    max-height: 250px;
+    margin: 0;
+    padding: 15px;
+    background: transparent;
+    border-radius: 5px;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+/* Bouton de copie */
+
+.post_message #codeBox .copyCode {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 0;
+    padding: 6px 12px;
+    background: var(--lighter);
+    color: var(--accentClrDark);
+    border: 1px solid var(--accentClrDark);
+    border-radius: 4px;
+    font-family: var(--font);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+/* Icône de copie */
+
+.post_message #codeBox .copyCode::before {
+    content: "\f0c5";
+    font-family: FontAwesome;
+    font-weight: normal;
+    font-size: 12px;
+}
+
+/* Survol */
+
+.post_message #codeBox .copyCode:hover {
+    background: var(--accentClrDark);
+    color: var(--lighter);
+}
+
+/* =========================================
+   ADAPTATION AUX THÈMES
+   ========================================= */
+
+/* Mode clair — neutralisation de la coloration */
+
+.post_message #codeBox code:not([data-color-scheme="dark"] *),
+.post_message #codeBox code:not([data-color-scheme="dark"] *) span {
+    color: var(--dark);
+}
+
+/* Mode sombre — bordure */
+
+[data-color-scheme="dark"] .post_message #codeBox > dd {
+    border-color: var(--greyish);
 }
