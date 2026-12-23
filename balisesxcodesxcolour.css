@@ -173,3 +173,86 @@ font-weight: bold;
 [data-color-scheme="dark"] .post_message #codeBox > dd {
     border-color: var(--greyish);
 }
+
+
+/* =========================================
+   BALISES SPOILER ET HIDE
+   ========================================= */
+
+/* Conteneur */
+
+.codebox:not(#codeBox) {
+    display: block;
+    width: 90%;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Contenu */
+
+.codebox:not(#codeBox) dd {
+    background: var(--neutralDark);
+    border-radius: 5px;
+    padding: 5px;
+    max-height: 250px;
+    max-width: 515px;
+    overflow: auto;
+}
+
+/* Intitulé */
+
+.codebox:not(#codeBox) dt {
+    font-weight: 700;
+    font-size: var(--little-size);
+}
+
+/* Conteneur auxiliaire */
+
+div.cont_code {
+    clear: right;
+}
+
+/* Spoiler fermé */
+
+.spoiler_content {
+    display: none;
+}
+
+/* Spoiler ouvert */
+
+.spoiler_content.hidden {
+    display: block;
+}
+
+/* =========================================
+   CITATIONS
+   ========================================= */
+
+/* Citation contenu */
+
+blockquote div {
+    padding-left: 20px;
+}
+
+/* Citation mention "... a écrit" */
+
+blockquote cite {
+    display: block;
+    margin-left: -20px;
+    font-style: normal;
+}
+
+/* Citation pseudo */
+
+blockquote cite a {
+    text-decoration: none !important;
+}
+
+/* =========================================
+   PARTICULARITÉS DU HIDE
+   ========================================= */
+
+.codebox.hidecode:not(#codeBox) dd {
+    background: transparent;
+    opacity: 0.8;
+}
