@@ -186,3 +186,120 @@
     outline: 1px solid var(--accentClrDark);
     outline-offset: 3px;
 }
+
+
+/* ========================================
+   NOW — ÉDITION DU PROFIL MAGIQUE
+   ======================================== */
+
+.now-magic-editor {
+    margin: 20px 0;
+    padding: 20px;
+    background: var(--lighter);
+    border: 1px solid var(--greyish);
+    border-radius: 5px;
+}
+
+.now-magic-editor-title {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--greyish);
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--textColor);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.now-magic-editor-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* Champs natifs */
+
+.now-magic-editor .now-magic-editor-field {
+    display: block;
+    float: none;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.now-magic-editor-field dt,
+.now-magic-editor-field dd {
+    display: block;
+    float: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Intitulés */
+
+.now-magic-editor-field dt label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 600;
+    color: color-mix(
+        in srgb,
+        var(--magic-color) 40%,
+        #252525
+    );
+}
+
+[data-color-scheme="dark"]
+.now-magic-editor-field dt label {
+    color: var(--magic-color);
+}
+
+
+/* Listes déroulantes */
+
+.now-magic-editor-field select {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 10px;
+    background: var(--neutralDark);
+    color: var(--textColor);
+    border: 1px solid var(--greyish);
+    border-radius: 4px;
+    font-family: var(--font);
+    font-size: 13px;
+}
+
+.now-magic-editor-field select:focus {
+    outline: 1px solid var(--magic-color);
+}
+
+
+/* Suppression des espacements natifs inutiles */
+
+.now-magic-editor-field dd > br {
+    display: none;
+}
+
+.now-magic-editor-field .italic:empty {
+    display: none;
+}
+
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .now-magic-editor-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
