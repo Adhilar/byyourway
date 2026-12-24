@@ -1,0 +1,158 @@
+/* --------------------------------------------
+   SÉLECTEUR D'EMBLÈMES DE MAISON 
+   -------------------------------------------- */
+
+#profile_field_8_31 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#profile_field_8_31 li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#profile_field_8_31 label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    padding: 8px 4px;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: var(--lighter);
+    cursor: pointer;
+    font-size: 0;
+    line-height: 0;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+
+/* Miniatures */
+
+#profile_field_8_31 img {
+    display: block;
+    width: 72px;
+    height: 72px;
+    padding: 6px;
+    box-sizing: border-box;
+    object-fit: contain;
+    border-radius: 4px;
+    order: 0;
+}
+
+
+/* Intitulés */
+
+#profile_field_8_31 label::after {
+    order: 1;
+    margin: 6px 0;
+    font-family: var(--font);
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--textColor);
+}
+
+
+/* Boutons radio */
+
+#profile_field_8_31 input[type="radio"] {
+    order: 2;
+    margin: 3px 0 0;
+    accent-color: var(--accentClrDark);
+}
+
+
+/* Survol */
+
+#profile_field_8_31 label:hover {
+    background: var(--greyish);
+}
+
+
+/* Emblème sélectionné */
+
+#profile_field_8_31 label:has(input:checked),
+#profile_field_8_31 label:has(input:focus-visible) {
+    background: var(--greyish);
+    border-color: var(--accentClrDark);
+}
+
+
+/*** COULEURS ET INTITULÉS DES MAISONS ***/
+
+/* Indei */
+#profile_field_8_31 img[alt="Indei"] {
+    background: #772A49;
+}
+
+#profile_field_8_31 label:has(img[alt="Indei"])::after {
+    content: "Indei";
+}
+
+/* Frate */
+#profile_field_8_31 img[alt="Frate"] {
+    background: #263B54;
+}
+
+#profile_field_8_31 label:has(img[alt="Frate"])::after {
+    content: "Frate";
+}
+
+/* Reve */
+#profile_field_8_31 img[alt="Reve"] {
+    background: #74649E;
+}
+
+#profile_field_8_31 label:has(img[alt="Reve"])::after {
+    content: "Reve";
+}
+
+/* Bitix */
+#profile_field_8_31 img[alt="Bitix"] {
+    background: #202124;
+}
+
+#profile_field_8_31 label:has(img[alt="Bitix"])::after {
+    content: "Bitix";
+}
+
+/* Aven */
+#profile_field_8_31 img[alt="Aven"] {
+    background: #315D50;
+}
+
+#profile_field_8_31 label:has(img[alt="Aven"])::after {
+    content: "Aven";
+}
+
+/* Epici */
+#profile_field_8_31 img[alt="Epici"] {
+    background: #BA6338;
+}
+
+#profile_field_8_31 label:has(img[alt="Epici"])::after {
+    content: "Epici";
+}
+
+/* Quen */
+#profile_field_8_31 img[alt="Quen"] {
+    background: #206B73;
+}
+
+#profile_field_8_31 label:has(img[alt="Quen"])::after {
+    content: "Quen";
+}
+
+/* Option sans emblème, si ajoutée ultérieurement */
+#profile_field_8_31 label:has(img[alt="Aucun"])::after {
+    content: "Aucun";
+}
