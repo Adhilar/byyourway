@@ -879,10 +879,16 @@ button.rep-button .rep-nb {
     text-align: justify;
 }
 
-/* Espacement des messages hors fiche de présentation */
+/* Espacement des messages ordinaires */
 
-.post_message:not(:has(.now-character-sheet)) {
+.post_message:not(:has(.now-character-sheet, .msg-admin)) {
     padding: 40px 55px;
+}
+
+/* Espacement des messages administratifs */
+
+.post_message:has(.msg-admin) {
+    padding: 40px 30px;
 }
 
 /*** ----------------------------------- ***/
