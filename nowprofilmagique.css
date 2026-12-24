@@ -303,3 +303,19 @@
     }
 
 }
+
+
+/* ========================================
+   NOW — CHAMPS NATIFS INUTILISÉS
+   ======================================== */
+
+fieldset:has(> .now-magic-editor) > dl:has(
+    [id="profile_field_16_-7"],
+    #profile_field_4_-12_2,
+    #profile_field_13_-11,
+    #profile_field_13_-9,
+    #profile_field_13_-8,
+    #profile_field_2_-20
+) {
+    display: none !important;
+}
