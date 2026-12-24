@@ -1,0 +1,959 @@
+/****** ------------------------------------------------------------------------------
+ ****** AFFICHAGE D'UN SUJET --------------------------------------------------------- ******/
+
+
+/*** ----------------------------------- ***/
+/*** PAGINATION HAUTE ------------------ ***/
+
+.topic_topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 35px;
+    margin-bottom: 10px;
+}
+
+.topic_buttons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.topic_pagination {
+    margin-left: auto;
+}
+
+
+/*** ----------------------------------- ***/
+/*** ENTÊTE DU SUJET ------------------- ***/
+
+.topic_header {
+    background: var(--neutralDark);
+    border-radius: 5px;
+
+    padding: 18px 20px 10px;
+    margin-bottom: 10px;
+}
+
+
+/* Titre du sujet */
+.topic_title {
+    margin: 0 0 18px;
+
+    text-align: center;
+}
+
+
+/* Ligne participants + navigation */
+.topic_header_bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    min-width: 0;
+}
+
+
+/*** PARTICIPANTS ***/
+
+.topic_participants {
+    min-width: 0;
+}
+
+
+/* Conteneur généré par POSTERS_LIST */
+.topic_participants .poster-list {
+    display: flex;
+    align-items: center;
+
+    margin: 0;
+
+    font-family: var(--font);
+}
+
+
+/* Avatar participant */
+.poster {
+    width: 30px;
+    height: 30px;
+
+    margin-left: -8px;
+
+    border: 2px solid var(--neutralDark);
+    border-radius: 50%;
+
+    background: var(--poster-avatar);
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Premier avatar */
+.poster:first-child {
+    margin-left: 0;
+}
+
+
+.poster a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* Nombre de participants */
+.poster-count {
+    margin-left: 8px;
+
+    font-size: 11px;
+}
+
+
+/* Liste supplémentaire */
+.poster-more {
+    position: relative;
+
+    display: grid;
+    place-items: center;
+}
+
+
+.poster-more-list {
+    display: none;
+}
+
+
+.poster-more:hover .poster-more-list {
+    display: block;
+
+    position: absolute;
+    z-index: 20;
+
+    top: 30px;
+    left: 0;
+
+    width: 150px;
+
+    padding: 10px;
+
+    background: var(--neutralDarker);
+
+    border-radius: 5px;
+}
+
+
+/*** NAVIGATION ***/
+
+.topic_navigation {
+    flex: 0 1 auto;
+
+    min-width: 0;
+
+    text-align: right;
+    white-space: nowrap;
+}
+
+
+/* On garde le fonctionnement existant de navigation_chain */
+.topic_navigation a {
+    font-size: 12px;
+}
+
+
+/*** ----------------------------------- ***/
+/*** CONTENEUR DES POSTS --------------- ***/
+
+.topic_posts {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+/*** ----------------------------------- ***/
+/*** UN POST --------------------------- ***/
+
+.post_row {
+    display: grid;
+
+    grid-template-columns: 200px minmax(0, 1fr);
+
+    column-gap: 15px;
+
+    position: relative;
+
+    background: var(--neutral);
+
+    border-radius: 5px;
+
+    overflow: hidden;
+}
+
+
+/*** ----------------------------------- ***/
+/*** COLONNE PROFIL -------------------- ***/
+
+.post_profile {
+    width: 230px;
+    padding: 15px;
+    background: var(--neutralDark);
+}
+
+
+/*** AVATAR ***/
+
+.post_avatar {
+    width: 200px;
+    height: 320px;
+
+    overflow: hidden;
+
+    background: var(--almostDark);
+}
+
+
+.post_avatar img {
+    display: block;
+
+    width: 200px;
+    height: 320px;
+
+    object-fit: cover;
+    object-position: center;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+    border-radius: 0;
+}
+
+
+/*** ----------------------------------- ***/
+/*** STATS : MESSAGES / RPS ------------ ***/
+
+.profile_stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    min-height: 65px;
+    border: var(--border);
+    margin-top: 25px;
+    background: var(--rgbback);
+    border-radius: 5px;
+    align-items: center;
+}
+
+
+.profile_stats .user_field {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    text-align: center;
+}
+
+/* Valeur : 3 / 0 */
+.profile_stats .field_content {
+    display: block;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--revaccClr);
+}
+
+.profile_stats .field_separator {
+    display: none !important;
+}
+
+/* Label imbriqué de Forumactif */
+.profile_stats .field_label span {
+    font-size: 8px;
+}
+
+/* Label : MESSAGES / RPS */
+.profile_stats .field_label {
+    display: block;
+    margin-top: 5px;
+    font-size: 8px;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+
+/* Séparation entre les deux stats */
+.profile_stats .user_field + .user_field {
+    border-left: 1px solid var(--neutralDarker);
+}
+
+
+/*** ----------------------------------- ***/
+/*** ONGLETS PROFIL -------------------- ***/
+
+.profile_tabs {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.post_profile .profile_tabs {
+    justify-content: center;
+    gap: 14px;
+}
+
+
+.profile_tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 2px solid var(--ephost);
+    border-radius: 50%;
+    background: var(--icon-color);
+    color: var(--contrast);
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+}
+
+
+.post_profile .profile_tab {
+    flex-shrink: 0;
+}
+
+.profile_tab ion-icon {
+    font-size: 16px;
+    padding-top: 3px;
+}
+
+
+.profile_tab:hover,
+.profile_tab.active {
+    background: var(--elathran);
+    color: var(--almostDark);
+}
+
+
+/*** CONTENU DES ONGLETS ***/
+
+.profile_tabs_content {
+    position: relative;
+    height: 265px;
+    border-top: 1px solid var(--neutralDarker);
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+
+.profile_tab_content {
+    display: none;
+    padding: 10px 2px;
+}
+
+.post_profile .profile_tab_content {
+    font-size: 12px;
+    font-family: var(--font);
+}
+
+
+.profile_tab_content.active {
+    display: block;
+}
+
+
+/*** CHAMPS DE PROFIL ***/
+
+.post_userinfo {
+    overflow: visible;
+
+    border: 0;
+
+    font-family: var(--font);
+    font-size: 10px;
+}
+
+
+.user_field {
+    margin-bottom: 5px;
+}
+
+
+.user_field:last-child {
+    margin-bottom: 0;
+}
+
+
+.user_field .field_label {
+    color: var(--accentClrDark) !important;
+    font-weight: 600;
+}
+
+.field-rps {
+    margin-top: -5px;
+}
+
+.field-posts .field_label {
+    font-size: 12px;
+}
+
+.field-rps .field_label {
+    font-size: 12px;
+}
+
+.user_field .field_content {
+    color: var(--textColor);
+}
+
+.profile_tab_content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    box-sizing: border-box;
+}
+
+.field-moi-en-gif img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid var(--echral);
+}
+
+
+.post_profile .profile_tab_content .post_userinfo {
+    font-size: inherit;
+}
+
+.post_profile .profile_tab_content .user_field {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.profile_tab_content .user_field .field_label {
+    display: inline;
+    margin: 0;
+}
+
+.profile_tab_content .user_field .field_content {
+    display: inline;
+    line-height: 1.4;
+}
+
+.profile_tab_content .field_separator {
+    display: none;
+}
+
+
+/* Deux-points par défaut */
+
+.profile_tab_content .user_field .field_label::after {
+    content: "\00a0:\00a0";
+}
+
+/* --------------------------------------------
+   Champs vides
+   -------------------------------------------- */
+
+.profile_tab_content .user_field.field-empty,
+.profile_tab_content .post_userinfo[hidden] {
+    display: none !important;
+}
+
+
+/* --------------------------------------------
+   Images intégrées aux zones de texte
+   -------------------------------------------- */
+
+.profile_tab_content .field_content img {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+    box-sizing: border-box;
+}
+
+
+/* --------------------------------------------
+   GIFs principaux des trois onglets
+   -------------------------------------------- */
+
+.profile_tab_content :is(
+    .field-moi-en-gif,
+    .field-moi-en-magietudes,
+    .field-last-moi
+) .field_label {
+    display: none;
+}
+
+.profile_tab_content :is(
+    .field-moi-en-gif,
+    .field-moi-en-magietudes,
+    .field-last-moi
+) .field_content {
+    display: block;
+    padding: 0;
+}
+
+.profile_tab_content :is(
+    .field-moi-en-gif,
+    .field-moi-en-magietudes,
+    .field-last-moi
+) .field_content img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    box-sizing: border-box;
+}
+
+
+/*** ----------------------------------- ***/
+/*** CONTACTS -------------------------- ***/
+
+.profil_contact:empty {
+    display: none;
+}
+
+.contact_default {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+
+/*** ----------------------------------- ***/
+/*** COLONNE CONTENU ------------------- ***/
+
+.post_content {
+    min-width: 0;
+    padding: 12px 0px 20px 0;
+}
+
+
+/*** ----------------------------------- ***/
+/*** IDENTITÉ : PSEUDO / RANG / LIENS -- ***/
+
+.post_identity {
+    --identity-bg: var(--neutralDark);
+    --identity-rank: inherit;
+    --identity-link-bg: var(--echral);
+    --identity-link-color: var(--elathran);
+
+    min-height: 58px;
+    padding: 8px 10px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    background: var(--identity-bg);
+    border-radius: 5px;
+    margin-left: 25px;
+    margin-top: -13px;
+}
+
+
+/* =========================================================
+   COULEURS DES MAISONS
+   ========================================================= */
+
+/* Indei */
+.post_identity:has(.post_pseudo .group-3) {
+    --identity-bg: #772A49;
+    --identity-rank: #F6EBE4;
+    --identity-link-bg: #F6EBE4;
+    --identity-link-color: #551E34;
+}
+
+/* Frate */
+.post_identity:has(.post_pseudo .group-4) {
+    --identity-bg: #263B54;
+    --identity-rank: #B2CBE3;
+    --identity-link-bg: #B2CBE3;
+    --identity-link-color: #1B293D;
+}
+
+/* Reve */
+.post_identity:has(.post_pseudo .group-5) {
+    --identity-bg: #74649E;
+    --identity-rank: #FFFFFF;
+    --identity-link-bg: #F5DFCB;
+    --identity-link-color: #40345F;
+}
+
+/* Bitix */
+.post_identity:has(.post_pseudo .group-6) {
+    --identity-bg: #202124;
+    --identity-rank: #F0EEE8;
+    --identity-link-bg: #D4B46C;
+    --identity-link-color: #101113;
+}
+
+/* Aven */
+.post_identity:has(.post_pseudo .group-7) {
+    --identity-bg: #315D50;
+    --identity-rank: #F6EBE4;
+    --identity-link-bg: #A9BDA6;
+    --identity-link-color: #253F36;
+}
+
+/* Epici */
+.post_identity:has(.post_pseudo .group-8) {
+    --identity-bg: #BA6338;
+    --identity-rank: #17100B;
+    --identity-link-bg: #FFE5A6;
+    --identity-link-color: #71371D;
+}
+
+/* Quen */
+.post_identity:has(.post_pseudo .group-9) {
+    --identity-bg: #206B73;
+    --identity-rank: #D4E6E4;
+    --identity-link-bg: #D4E6E4;
+    --identity-link-color: #164B51;
+}
+
+/* Nohne */
+.post_identity:has(.post_pseudo .group-10) {
+    --identity-bg: #B7B4B4;
+    --identity-rank: #303030;
+    --identity-link-bg: #303030;
+    --identity-link-color: #E5E5E5;
+}
+
+/* Citizens : couleurs natives du forum */
+
+
+/* =========================================================
+   STRUCTURE DU BLOC D'IDENTITÉ
+   ========================================================= */
+
+.post_identity_text {
+    flex: 1;
+    min-width: 0;
+}
+
+.post_identity_icon {
+    flex: 0 0 auto;
+    align-self: center;
+}
+
+.post_identity_icon:empty {
+    display: none;
+}
+
+
+/* Pseudo */
+.post_pseudo {
+    margin: 0 0 -4px 5px;
+    font-family: var(--font5);
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.post_pseudo strong {
+    font-weight: 500;
+}
+
+
+/* Rang */
+.post_rank {
+    display: block;
+    margin: 5px 0 0 5px;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--identity-rank);
+}
+
+.post_rank br {
+    display: none;
+}
+
+.post_rank img {
+    max-height: 20px;
+    max-width: 90px;
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   LIENS SOUS LE RANG
+   ========================================================= */
+
+.post_character_links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    margin-top: 8px;
+    margin-left: 5px;
+    font-size: 12px;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+
+/* Contacts personnalisés */
+.post_character_links .contact_field {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+
+/* Profil + MP */
+.post_character_links .contact_default {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.post_character_links .contact_default:empty {
+    display: none;
+}
+
+
+/* Tous les liens */
+.post_character_links a {
+    display: inline-block;
+    color: var(--identity-link-color);
+    font-family: var(--font);
+    font-size: 9px;
+    font-weight: 500;
+    text-decoration: none;
+    background: var(--identity-link-bg);
+    padding: 4px;
+    transition: background-color .2s ease, color .2s ease;
+}
+
+/* Liens aux couleurs des maisons */
+.post_identity:has(.post_pseudo :is(
+    .group-3, .group-4, .group-5, .group-6,
+    .group-7, .group-8, .group-9, .group-10
+)) .post_character_links a {
+    background: var(--identity-link-color);
+    color: var(--identity-link-bg);
+}
+
+.post_character_links a:hover {
+    background: var(--identity-link-color);
+    color: var(--identity-link-bg);
+}
+
+.post_identity:has(.post_pseudo :is(
+    .group-3, .group-4, .group-5, .group-6,
+    .group-7, .group-8, .group-9, .group-10
+)) .post_character_links a:hover {
+    background: var(--identity-link-bg);
+    color: var(--identity-link-color);
+}
+
+.post_character_links img {
+    display: none;
+}
+
+
+/*** ----------------------------------- ***/
+/*** DATE + ACTIONS -------------------- ***/
+
+.post_details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 96%;
+    margin-top: 8px;
+    padding: 6px 8px;
+    background: var(--almostDark);
+    font-size: 9px;
+    text-transform: uppercase;
+    margin-left: 25px;
+}
+
+
+.post_date {
+    min-width: 0;
+}
+
+
+.post_date a {
+    color: var(--accentClrDark);
+}
+
+
+.post_date_separator {
+    margin: 0 5px;
+}
+
+
+/* Actions à droite */
+.post_actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    margin-left: auto;
+}
+
+
+ul.profile-icons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 2px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+
+ul.profile-icons li {
+    padding: 2px 4px;
+
+    border-radius: 4px;
+}
+
+
+ul.profile-icons li:hover {
+    background: var(--neutralDark);
+}
+
+
+/* Cache les boutons vides */
+.profile-icons a[href=""] {
+    display: none;
+}
+
+
+/*** LIKE ***/
+
+.like_button {
+    float: none;
+    cursor: pointer;
+    color: red;
+    font-size: 13px;
+    background: var(--neutral);
+    padding: 3px;
+}
+
+
+.rep-button, .rep-button:active, .rep-button:focus {
+    background: var(--neutral);
+    border: none;
+    font-weight: 600;
+    color: red;
+    padding: 3px 5px;
+}
+
+
+.rep-button:hover {
+    background: var(--contrastLighter);
+}
+
+
+button.rep-button .rep-nb {
+    margin-left: 5px;
+    padding: 0 3px;
+    background: var(--neutral);
+    border-radius: 3px;
+}
+
+
+/*** ----------------------------------- ***/
+/*** MESSAGE --------------------------- ***/
+
+.post_message {
+    min-height: 350px;
+    padding: 30px 5px 30px 25px;
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Espacement des messages hors fiche de présentation */
+
+.post_message:not(:has(.now-character-sheet)) {
+    padding: 40px 55px;
+}
+
+/*** ----------------------------------- ***/
+/*** SIGNATURE ------------------------- ***/
+
+.signature_div {
+    margin: 20px 40px 0 90px;
+    padding-top: 50px;
+    border-top: 1px solid var(--accentClr);
+    display: flex;
+    justify-content: center;
+}
+
+
+/*** ----------------------------------- ***/
+/*** DIVERS ---------------------------- ***/
+
+a.fa-mention {
+    cursor: pointer;
+
+    font-weight: 300;
+}
+
+
+.online:empty {
+    display: none;
+}
+
+
+/* =========================================================
+   CHAMPS SPECIAUX DU PROFIL
+   ========================================================= */
+
+
+/* ---------- LIENS PERSONNAGE ---------- */
+
+.post_character_links .user_field {
+    margin: 0;
+}
+
+
+/* Masquer les intitulés des liens de contact */
+
+.post_character_links .field_label,
+.post_character_links .field_separator {
+    display: none;
+}
+
+
+/* ---------- EMBLÈME MAISON ---------- */
+
+.post_identity_icon .user_field {
+    margin: 0;
+}
+
+.post_identity_icon .field_label,
+.post_identity_icon .field_separator {
+    display: none;
+}
+
+.post_identity_icon img {
+    display: block;
+    max-width: 60px;
+    max-height: 60px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+
+/* ---------- CHAMPS VIDES ---------- */
+
+.user_field:has(.field_content:empty) {
+    display: none;
+}
