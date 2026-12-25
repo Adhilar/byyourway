@@ -62,11 +62,12 @@
 /* Conteneur du lien de bienvenue et notification */
 #fa_right {
     align-items: center;
-    display: flex;
+    /*display: flex;*/
     height: 26px;
     margin-right: 5px;
     right: 0!important;
     position: fixed;
+    display: none;
 }
 
 #fa_right #fa_notifications, #fa_welcome {
