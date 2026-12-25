@@ -8,7 +8,7 @@
 /* Bouton de notification */
 #notiffi_button {
     cursor: pointer;
-    background: var(--neutralDark);
+    background: var(--navbar-link-bg);
     border-radius: 5px;
     display: flex;
     align-items: center;
