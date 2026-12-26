@@ -184,7 +184,7 @@ font-weight: bold;
 .post_message .codebox.spoiler:not(#codeBox) {
     display: block;
     position: relative;
-    width: 90%;
+    width: 100%;
     margin: 15px auto;
     padding: 0;
     border: 1px solid var(--border1);
@@ -278,7 +278,7 @@ font-weight: bold;
 .post_message .codebox.hidecode:not(#codeBox) {
     display: block;
     position: relative;
-    width: 90%;
+    width: 95%;
     margin: 15px auto;
     padding: 12px;
     background: var(--light-grey);
