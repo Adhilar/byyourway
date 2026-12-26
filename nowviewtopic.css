@@ -287,7 +287,7 @@
 
 /* Séparation entre les deux stats */
 .profile_stats .user_field + .user_field {
-    border-left: 1px solid var(--neutralDarker);
+    border-left: 1px solid var(--border1);
 }
 
 
@@ -305,7 +305,7 @@
     gap: 14px;
 }
 
-
+/* Boutons des onglets du profil : état normal */
 .profile_tab {
     display: flex;
     align-items: center;
@@ -315,7 +315,7 @@
     padding: 0;
     border: 2px solid var(--ephost);
     border-radius: 50%;
-    background: var(--icon-color);
+    background: var(--accentClr);
     color: var(--contrast);
     cursor: pointer;
     transition: all .2s ease-in-out;
@@ -331,20 +331,21 @@
     padding-top: 3px;
 }
 
-
+/* Boutons des onglets du profil : survol et état actif */
 .profile_tab:hover,
 .profile_tab.active {
     background: var(--elathran);
-    color: var(--almostDark);
+    color: var(--neutral);
 }
 
 
 /*** CONTENU DES ONGLETS ***/
 
+/* Conteneur du contenu des onglets du profil */
 .profile_tabs_content {
     position: relative;
     height: 265px;
-    border-top: 1px solid var(--neutralDarker);
+    border-top: 1px solid var(--border1);
     overflow: auto;
     scrollbar-width: none;
 }
@@ -409,20 +410,15 @@
     color: var(--textColor);
 }
 
+/* Apparence générale des images dans les onglets du profil */
 .profile_tab_content img {
     display: block;
     max-width: 100%;
     height: auto;
     object-fit: contain;
     box-sizing: border-box;
+    border: 3px solid var(--border1);
 }
-
-.field-moi-en-gif img {
-    max-width: 100%;
-    height: auto;
-    border: 4px solid var(--echral);
-}
-
 
 .post_profile .profile_tab_content .post_userinfo {
     font-size: inherit;
@@ -760,6 +756,7 @@
 /*** ----------------------------------- ***/
 /*** DATE + ACTIONS -------------------- ***/
 
+/* Barre des détails du message : titre, date et actions */
 .post_details {
     display: flex;
     align-items: center;
@@ -767,7 +764,7 @@
     width: 96%;
     margin-top: 8px;
     padding: 6px 8px;
-    background: var(--almostDark);
+    background: var(--light-grey);
     font-size: 9px;
     text-transform: uppercase;
     margin-left: 25px;
