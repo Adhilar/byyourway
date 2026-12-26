@@ -313,9 +313,9 @@
     width: 32px;
     height: 32px;
     padding: 0;
-    border: 2px solid var(--ephost);
+    border: 2px solid var(--accentClr);
     border-radius: 50%;
-    background: var(--accentClr);
+    background: var(--greyish);
     color: var(--contrast);
     cursor: pointer;
     transition: all .2s ease-in-out;
@@ -327,15 +327,14 @@
 }
 
 .profile_tab ion-icon {
-    font-size: 16px;
     padding-top: 3px;
 }
 
 /* Boutons des onglets du profil : survol et état actif */
 .profile_tab:hover,
 .profile_tab.active {
-    background: var(--elathran);
-    color: var(--neutral);
+    background: var(--deep-color2);
+    color: var(--elathran);
 }
 
 
