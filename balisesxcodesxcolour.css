@@ -176,40 +176,84 @@ font-weight: bold;
 
 
 /* =========================================
-   BALISES SPOILER ET HIDE
+   SPOILER
    ========================================= */
 
-/* Conteneur */
+/* Conteneur principal du spoiler */
 
-.codebox:not(#codeBox) {
+.post_message .codebox.spoiler:not(#codeBox) {
     display: block;
-    width: 90%;
-    margin: 0 auto;
     position: relative;
-}
-
-/* Contenu */
-
-.codebox:not(#codeBox) dd {
-    background: var(--neutralDark);
+    width: 90%;
+    margin: 15px auto;
+    padding: 0;
+    border: 1px solid var(--border1);
     border-radius: 5px;
-    padding: 5px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Intitulé cliquable du spoiler */
+
+.post_message .spoiler > dt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 0;
+    padding: 10px 14px;
+    background: var(--accentClr);
+    color: var(--ephost);
+    font-family: var(--font3);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+/* Survol de l'intitulé */
+
+.post_message .spoiler > dt:hover {
+    background: var(--neutralDark);
+}
+
+/* Symbole du spoiler fermé */
+
+.post_message .spoiler > dt::after {
+    content: "+";
+    flex-shrink: 0;
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Symbole du spoiler ouvert */
+
+.post_message .spoiler:has(> dd > .spoiler_content:not([hidden])) > dt::after {
+    content: "−";
+}
+
+/* Conteneur intermédiaire du contenu */
+
+.post_message .spoiler > dd {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    max-width: none;
+    max-height: none;
+}
+
+/* Apparence du contenu du spoiler */
+
+.post_message .spoiler_content {
+    padding: 14px;
+    background: var(--neutralDark);
+    color: var(--textColor);
+    border-top: 1px solid var(--border1);
     max-height: 250px;
-    max-width: 515px;
     overflow: auto;
-}
-
-/* Intitulé */
-
-.codebox:not(#codeBox) dt {
-    font-weight: 700;
-    font-size: var(--little-size);
-}
-
-/* Conteneur auxiliaire */
-
-div.cont_code {
-    clear: right;
 }
 
 /* Spoiler fermé */
@@ -222,6 +266,83 @@ div.cont_code {
 
 .spoiler_content.hidden {
     display: block;
+}
+
+
+/* =========================================
+   HIDE
+   ========================================= */
+
+/* Conteneur principal du hide */
+
+.post_message .codebox.hidecode:not(#codeBox) {
+    display: block;
+    position: relative;
+    width: 90%;
+    margin: 15px auto;
+    padding: 12px;
+    background: var(--light-grey);
+    border-left: 3px solid var(--equilox);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Intitulé natif ou généré du hide */
+
+.post_message .hidecode > dt,
+.post_message .hidecode:not(:has(> dt))::before {
+    display: block;
+    margin: 0;
+    padding: 0 0 8px 20px;
+    border-bottom: 1px solid var(--border2);
+    color: var(--equilox);
+    font-family: var(--font3);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .5px;
+    line-height: 18px;
+    text-transform: uppercase;
+}
+
+/* Intitulé généré en l'absence de titre natif */
+
+.post_message .hidecode:not(:has(> dt))::before {
+    content: "Contenu masqué";
+}
+
+/* Icône cadenas */
+
+.post_message .hidecode::after {
+    content: "\f023";
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: var(--equilox);
+    font-family: FontAwesome;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+/* Contenu du hide */
+
+.post_message .hidecode > dd {
+    margin: 10px 0 0;
+    padding: 0;
+    background: transparent;
+    color: var(--textColor);
+    max-width: none;
+    max-height: 250px;
+    overflow: auto;
+    opacity: 1;
+}
+
+
+/* =========================================
+   CONTENEUR AUXILIAIRE DES BALISES
+   ========================================= */
+
+div.cont_code {
+    clear: right;
 }
 
 /* =========================================
@@ -246,13 +367,4 @@ blockquote cite {
 
 blockquote cite a {
     text-decoration: none !important;
-}
-
-/* =========================================
-   PARTICULARITÉS DU HIDE
-   ========================================= */
-
-.codebox.hidecode:not(#codeBox) dd {
-    background: transparent;
-    opacity: 0.8;
 }
