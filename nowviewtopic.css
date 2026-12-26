@@ -764,6 +764,12 @@
     margin-left: 0;
 }
 
+/* Fond de la barre des détails des messages administratifs */
+.post_row:has(.msg-admin) .post_details {
+    background: transparent;
+    margin: 7px 15px;
+}
+
 .post_date {
     min-width: 0;
 }
@@ -878,7 +884,7 @@ button.rep-button .rep-nb {
 /* Espacement des messages administratifs */
 
 .post_message:has(.msg-admin) {
-    padding: 40px 30px;
+    padding: 40px 20px 0;
 }
 
 /* Espacement des messages contenant une fiche de présentation */
