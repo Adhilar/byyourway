@@ -11,12 +11,13 @@
 
 /* Conteneur principal */
 
+/* Conteneur principal du profil magique */
 .now-magic-profile {
     width: 100%;
     box-sizing: border-box;
     margin-top: 15px;
     padding-top: 12px;
-    border-top: 1px solid var(--greyish);
+    border-top: 1px solid var(--border1);
 }
 
 
@@ -81,6 +82,7 @@
     height: 6px;
 }
 
+/* Apparence générale des segments des barres de maîtrise */
 .now-magic-bar i {
     display: block;
     height: 6px;
@@ -88,6 +90,12 @@
     background: var(--greyish);
 }
 
+/* Segments non remplis des familles magiques renseignées */
+.now-magic-skill:not(.now-magic-unknown) .now-magic-bar i:not(.on) {
+    background: var(--border1);
+}
+
+/* Segments remplis selon la couleur de la famille magique */
 .now-magic-bar i.on {
     background: var(--magic-color);
 }
