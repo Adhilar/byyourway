@@ -177,19 +177,14 @@
 /*** ----------------------------------- ***/
 /*** UN POST --------------------------- ***/
 
+/* Structure générale du post */
 .post_row {
     display: grid;
-
-    grid-template-columns: 200px minmax(0, 1fr);
-
-    column-gap: 15px;
-
+    grid-template-columns: 230px minmax(0, 1fr);
+    column-gap: 10px;
     position: relative;
-
     background: var(--neutral);
-
     border-radius: 5px;
-
     overflow: hidden;
 }
 
@@ -547,7 +542,7 @@
     gap: 15px;
     background: var(--identity-bg);
     border-radius: 5px;
-    margin-left: 25px;
+    margin-left: 0;
     margin-top: -13px;
 }
 
@@ -760,15 +755,14 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: 96%;
+    width: auto;
     margin-top: 8px;
     padding: 6px 8px;
     background: var(--light-grey);
     font-size: 9px;
     text-transform: uppercase;
-    margin-left: 25px;
+    margin-left: 0;
 }
-
 
 .post_date {
     min-width: 0;
@@ -887,12 +881,17 @@ button.rep-button .rep-nb {
     padding: 40px 30px;
 }
 
+/* Espacement des messages contenant une fiche de présentation */
+.post_message:has(.now-character-sheet) {
+    padding: 40px 5px;
+}
+
 /*** ----------------------------------- ***/
 /*** SIGNATURE ------------------------- ***/
 
 .signature_div {
-    margin: 20px 40px 0 90px;
-    padding-top: 50px;
+    margin: 0px 40px;
+    padding-top: 40px;
     border-top: 1px solid var(--accentClr);
     display: flex;
     justify-content: center;
