@@ -522,6 +522,7 @@
 .post_content {
     min-width: 0;
     padding: 12px 0px 20px 0;
+    background: var(--rgbback);
 }
 
 
