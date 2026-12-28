@@ -1,56 +1,184 @@
-/****** ------------------------------------------------------------------------------
- ****** MEMBRES ------------------------------------------------------ ******/
-
 /*** ------------------------------- ***/
 /*** PAGE DE PROFIL ---------------- ***/
 
-.user_profile {
-  background: var(--neutral);
-  border-radius: 5px;
-  display: grid;
-  grid-template-columns: max-content auto;
-  padding: 10px;
-  grid-gap: 20px;
+/* =========================================
+   WOMBAT — APPARENCE GÉNÉRALE
+========================================= */
+
+/* Conteneur extérieur */
+
+#wombat {
+    background: var(--neutralDark);
+    padding: 10px;
+    border-radius: 10px;
 }
 
-.profile_avatar {
-  width: 200px;
+/* Pseudo du personnage */
+
+#wombat .page-title {
+    font-family: var(--font3);
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: .5px;
+    text-align: center;
+    margin: 12px 0 20px;
 }
 
-.profile_infos {}
+/* Contraste du pseudo — mode clair */
 
-.profile_contact {
-  display: flex;
-  gap: 5px;
-  float: right;
+#wombat:not([data-color-scheme="dark"] *) .page-title {
+    filter: brightness(.55);
 }
 
-.profile_content {
-  height: 265px;
-  overflow: auto;
+/* Conteneur intérieur */
+
+#wombat .user_profile {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 20px;
+    padding: 10px;
+    background: var(--neutral);
+    border-radius: 6px;
 }
 
-.profile_field {
-  margin: 10px 0;
-  display: grid;
-  grid-template-columns: 135px auto;
-  grid-gap: 10px;
+
+/* =========================================
+   WOMBAT — AVATAR
+========================================= */
+
+/* Conteneur de l'avatar */
+
+#wombat .profile_avatar {
+    width: 200px;
 }
 
-.profile_field label,
-.profile_field label>span {
-  font-weight: 600;
-  color: var(--link);
+/* Image de l'avatar */
+
+#wombat .profile_avatar img {
+    display: block;
+    width: 200px;
+    height: 320px;
+    object-fit: cover;
+    border: 3px solid var(--border1);
+    box-sizing: border-box;
+    border-radius: 4px;
 }
 
-.profile_field field {
-  position: relative;
+
+/* =========================================
+   WOMBAT — INFORMATIONS DU PERSONNAGE
+========================================= */
+
+/* Colonne des informations */
+
+#wombat .profile_infos {
+    min-width: 0;
+    color: var(--textColor);
 }
 
-.profile_admin {
-  text-align: center;
-  margin: 10px 0 0;
+/* Rang du personnage */
+
+#wombat .profile_infos > strong {
+    font-family: var(--font3);
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--revaccClr);
 }
+
+/* Conteneur des contacts */
+
+#wombat .profile_contact {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    float: right;
+}
+
+/* Conteneur défilant des champs */
+
+#wombat .profile_content {
+    height: 265px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 8px;
+    font-family: var(--font);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   WOMBAT — CHAMPS DU PROFIL
+========================================= */
+
+/* Organisation des champs */
+
+#wombat .profile_field {
+    display: grid;
+    grid-template-columns: 135px minmax(0, 1fr);
+    align-items: start;
+    gap: 10px;
+    margin: 0;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--neutralDark);
+}
+
+/* Intitulés des champs */
+
+#wombat .profile_field label,
+#wombat .profile_field label > span {
+    font-weight: 600;
+    color: var(--accentClrDark) !important;
+}
+
+/* Valeurs des champs */
+
+#wombat .profile_field field {
+    display: block;
+    position: relative;
+    min-width: 0;
+    color: var(--textColor);
+    overflow-wrap: anywhere;
+}
+
+/* Images contenues dans les champs */
+
+#wombat .profile_field field img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* GIF du personnage */
+
+#wombat .profile_field field img[src*=".gif" i] {
+    border: 3px solid var(--border1);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   WOMBAT — ADMINISTRATION DU MEMBRE
+========================================= */
+
+/* Conteneur des liens */
+
+#wombat .profile_admin {
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+/* Lien vers le profil administratif */
+
+#wombat .profile_admin a {
+    font-family: var(--font3);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: var(--revaccClr);
+}
+
 
 /* Bouton "suivre le membre" */
 .followBtn {
@@ -210,4 +338,75 @@
     margin-top: 5px;
     font-size: 11px;
     color: var(--revaccClr);
+}
+
+/* =========================================
+   WOMBAT — ALIGNEMENT DE L'ÉDITION RAPIDE
+========================================= */
+
+/* Organisation du champ modifiable */
+
+#wombat .now-field-editable field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Valeur en mode lecture */
+
+#wombat .now-field-editable .field_uneditable {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Valeur en mode édition */
+
+#wombat .now-field-editable .field_editable {
+    min-width: 0;
+    max-width: calc(100% - 34px);
+}
+
+/* Boutons d'édition et de validation */
+
+#wombat .now-wombat-edit,
+#wombat .now-wombat-valid {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+/* Message d'erreur sous le champ */
+
+#wombat .now-wombat-error {
+    flex-basis: 100%;
+}
+
+
+/* =========================================
+   WOMBAT — CHAMPS NATIFS MASQUÉS
+========================================= */
+
+/* Date de naissance */
+#wombat #field_id-12 {
+    display: none;
+}
+
+/* Localisation */
+#wombat #field_id-11 {
+    display: none;
+}
+
+/* Emploi et loisirs */
+#wombat #field_id-9 {
+    display: none;
+}
+
+/* Humeur */
+#wombat #field_id-8 {
+    display: none;
+}
+
+/* Commentaires */
+#wombat #field_id-20 {
+    display: none;
 }
