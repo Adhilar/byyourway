@@ -445,7 +445,7 @@
 
 /* Container principal */
 
-.now-memberlist {
+.container.now-memberlist {
     background: var(--neutralDark);
 }
 
