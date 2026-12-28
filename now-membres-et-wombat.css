@@ -437,3 +437,91 @@
 #wombat #field_id-20 {
     display: none;
 }
+
+
+/* =========================================
+   LISTE DES MEMBRES
+========================================= */
+
+/* Container principal */
+
+.now-memberlist {
+    background: var(--neutralDark);
+}
+
+/* Cartes des membres */
+
+.now-memberlist .userlist_profil {
+    background: var(--neutral);
+}
+
+/* Avatars des membres */
+
+.now-memberlist .userlist_avatar img {
+    border: 3px solid var(--border1);
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+/* Pseudos des membres */
+
+.now-memberlist .userlist_pseudo {
+    font-family: var(--font3);
+    font-size: var(--large-size);
+}
+
+/* Contraste des pseudos en mode clair */
+
+.now-memberlist:not([data-color-scheme="dark"] *) .userlist_pseudo a {
+    filter: brightness(0.55);
+}
+
+/* Informations des membres */
+
+.now-memberlist .userlist_infos {
+    color: var(--textColor);
+    line-height: 1.5;
+}
+
+/* Intitulés des informations */
+
+.now-memberlist .userlist_infos > span {
+    color: var(--accentClrDark);
+    font-weight: 600;
+}
+
+
+/* =========================================
+   LISTE DES MEMBRES — BARRE DE RECHERCHE
+========================================= */
+
+/* Champ de recherche et sélecteurs */
+
+.now-memberlist-search input[type="text"],
+.now-memberlist-search select {
+    background: var(--neutralDark);
+    color: var(--textColor);
+    border: 1px solid var(--border1);
+    border-radius: 5px;
+    height: 36px;
+    box-sizing: border-box;
+}
+
+/* Bouton de validation */
+
+.now-memberlist-search .button2 {
+    background: var(--accentClr);
+    color: var(--contrast);
+    border: 1px solid var(--border1);
+    border-radius: 5px;
+    height: 36px;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+/* Bouton de validation au survol */
+
+.now-memberlist-search .button2:hover {
+    background: var(--neutralDark);
+    color: var(--accentClrDark);
+}
