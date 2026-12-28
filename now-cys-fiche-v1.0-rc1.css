@@ -27,3 +27,43 @@
 .now-character-sheet h3{padding:0}
 .now-character-sheet .fieldlist{grid-template-columns:minmax(0,1fr)}
 @media(max-width:550px){.now-character-sheet .hero h1{text-align:center}}
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — ONGLETS
+========================================= */
+
+/* Barre des onglets */
+
+.now-character-sheet.now-tabs-ready .nav {
+    justify-content: center;
+    gap: 6px;
+}
+
+/* Onglets inactifs */
+
+.now-character-sheet.now-tabs-ready .nav a {
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Onglet actif */
+
+.now-character-sheet.now-tabs-ready .nav a[aria-selected="true"] {
+    background: #443011;
+    color: #F3D294;
+    border-color: #745427;
+}
+
+/* Sections inactives */
+
+.now-character-sheet.now-tabs-ready .section[hidden] {
+    display: none !important;
+}
+
+/* Espacement de la section active */
+
+.now-character-sheet.now-tabs-ready .section {
+    margin-top: 20px;
+}
