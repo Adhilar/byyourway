@@ -233,3 +233,69 @@ body,
     font-family: var(--font-title);
     font-weight: 500;
 }
+
+
+/* =========================================
+   CREATE YOUR STORY — QUESTIONNAIRE
+========================================= */
+
+/* Couleurs spécifiques aux contenus */
+
+:root {
+    --family-gold: #EDC991;
+    --family-gold-bg: #3B3027;
+
+    --course-required: #D5BC83;
+    --course-optional: #9DBFB5;
+}
+
+html[data-theme="light"] {
+    --family-gold: #795522;
+    --family-gold-bg: #E3D7C7;
+
+    --course-required: #795522;
+    --course-optional: #365A61;
+}
+
+
+/* =========================================
+   FAMILLES MAGIQUES
+========================================= */
+
+/* Familles dorées */
+
+.skillbox.gold {
+    background: var(--family-gold-bg);
+    color: var(--family-gold);
+}
+
+/* Segments vides */
+
+.skillbar i:not(.on) {
+    background: var(--line);
+    opacity: 1;
+}
+
+
+/* =========================================
+   OPTIONS À DOMINANTE DORÉE
+========================================= */
+
+.choice.gold,
+.choice.gold:has(input:checked) {
+    background: var(--family-gold-bg);
+    color: var(--family-gold);
+}
+
+
+/* =========================================
+   STATUTS DES MATIÈRES UNIVERSITAIRES
+========================================= */
+
+.course-status.obligatory {
+    color: var(--course-required);
+}
+
+.course-status.optional {
+    color: var(--course-optional);
+}
