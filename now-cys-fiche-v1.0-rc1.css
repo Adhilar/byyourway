@@ -294,6 +294,6 @@
 
 .post_message .now-character-sheet:not([data-color-scheme="dark"] *) .masthead .mark,
 .post_message .now-character-sheet:not([data-color-scheme="dark"] *) .label-line span {
-    background: var(--revaccClr);
+    background: color-mix(in srgb, var(--contrastLighter) 60%, var(--contrast));
     color: var(--neutral);
 }
