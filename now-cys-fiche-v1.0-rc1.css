@@ -454,3 +454,51 @@
 .post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill small {
     color: var(--textColor);
 }
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — TABLEAUX UNIVERSITAIRES
+========================================= */
+
+/* Intitulés des années universitaires */
+
+.post_message .now-character-sheet .tabletitle {
+    color: var(--ephost);
+    border-bottom-color: var(--border1);
+}
+
+/* Lignes de séparation */
+
+.post_message .now-character-sheet .courses th,
+.post_message .now-character-sheet .courses td {
+    border-bottom-color: var(--border1);
+}
+
+/* En-têtes des colonnes */
+
+.post_message .now-character-sheet .courses th {
+    color: var(--textColorAccent);
+}
+
+/* Intitulés des matières */
+
+.post_message .now-character-sheet .courses td {
+    color: var(--textColor);
+}
+
+
+/* =========================================
+   TABLEAUX UNIVERSITAIRES — MODE CLAIR
+========================================= */
+
+/* Matières obligatoires */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .courses .status.required {
+    color: #795522;
+}
+
+/* Matières facultatives suivies */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .courses .status.optional {
+    color: var(--equilox);
+}
