@@ -2,6 +2,8 @@
    CREATE YOUR STORY — FONDATIONS CHROMATIQUES
 ========================================= */
 
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=Metrophobic&family=Oswald:wght@400;500;600;700&display=swap');
+
 /* Mode sombre — thème par défaut */
 
 :root {
@@ -30,6 +32,12 @@
 
     --danger: #E6A4B0;
     --focus: #C295A7;
+
+   /* Typographie commune aux deux modes */
+
+   --font: 'Metrophobic', sans-serif;
+   --font-title: 'Oswald', sans-serif;
+   --font-question: 'Barlow Semi Condensed', sans-serif;
 }
 
 
@@ -179,3 +187,49 @@ html[data-theme="light"] .instrument .pet-choice{color:color-mix(in srgb,var(--w
 /* Navigation de la page autonome */
 .tools{flex-wrap:wrap;justify-content:flex-end}.tools .now-return{text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
 @media(max-width:480px){.top{flex-wrap:wrap}.tools{justify-content:flex-start;width:100%}}
+
+
+/* =========================================
+   CREATE YOUR STORY — TYPOGRAPHIE
+========================================= */
+
+/* Interface et contenus */
+
+body,
+.brand small {
+    font-family: var(--font);
+}
+
+/* Titres principaux et titres de sections */
+
+.brand,
+.intro h1,
+.intro-panel h2,
+.review .rowhead h2,
+.review .section-title,
+.preview-toolbar h2 {
+    font-family: var(--font-title);
+    font-weight: 500;
+}
+
+/* Questions du formulaire */
+
+.question {
+    font-family: var(--font-question);
+    font-weight: 600;
+}
+
+/* Noms des personnages */
+
+.profile strong,
+.draft strong {
+    font-family: var(--font-question);
+    font-weight: 600;
+}
+
+/* Monogramme du personnage */
+
+.profile-icon {
+    font-family: var(--font-title);
+    font-weight: 500;
+}
