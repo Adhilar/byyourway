@@ -142,6 +142,9 @@
 
 .post_message .now-character-sheet .hero h1 {
     color: var(--ephost);
+    font-family: 'Barlow Semi Condensed', var(--font3), sans-serif;
+    font-weight: 600;
+    letter-spacing: -.6px;
 }
 
 /* Situation professionnelle et universitaire */
