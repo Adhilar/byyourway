@@ -408,3 +408,49 @@
 .post_message .now-character-sheet:not([data-color-scheme="dark"] *) .card.gold {
     --accent: color-mix(in srgb, var(--deep-color3) 20%, var(--contrast));
 }
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — APTITUDES MAGIQUES
+========================================= */
+
+/* Segments vides — deux modes */
+
+.post_message .now-character-sheet .skill .bar i:not(.on) {
+    background: var(--border1);
+}
+
+
+/* =========================================
+   APTITUDES MAGIQUES — MODE CLAIR
+========================================= */
+
+/* Familles bleues */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-blue {
+    --family-color: #405D75;
+}
+
+/* Familles turquoise */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-teal {
+    --family-color: var(--elathran);
+}
+
+/* Familles dorées */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-gold {
+    --family-color: #795522;
+}
+
+/* Familles violettes */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-purple {
+    --family-color: var(--title-color);
+}
+
+/* Intitulés des niveaux de maîtrise */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill small {
+    color: var(--textColor);
+}
