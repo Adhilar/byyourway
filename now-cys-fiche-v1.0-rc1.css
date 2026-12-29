@@ -2,11 +2,11 @@
    Version consolidée — 29/12/2026
 
    1. Socle commun : structure, styles et palette autonome.
-   2. Adaptation Forumactif : palette NOW dans .post_message.
-   3. Variantes claires : limitées aux fiches hors du thème sombre.
+   2. Adaptation NOW commune : messages du forum et prévisualisation CYS.
+   3. Variantes claires : data-color-scheme (forum) / data-theme (atelier).
 
-   Les couleurs autonomes sont conservées pour la prévisualisation de
-   l'atelier CYS ; les variables du forum priment dans les messages.
+   Le socle autonome reste disponible ; le forum et l’atelier utilisent
+   la même palette NOW via les variables de leur environnement.
    Le point de rupture reste fixé à 550 px.
 */
 
@@ -995,41 +995,41 @@
 
 /* Fond général */
 
-.post_message .now-character-sheet {
+:is(.post_message, .preview-shell) .now-character-sheet {
     background: transparent;
     color-scheme: inherit;
 }
 
 /* Cadre extérieur */
 
-.post_message .now-character-sheet .frame {
+:is(.post_message, .preview-shell) .now-character-sheet .frame {
     background: var(--neutralDark);
     border-color: var(--border1);
 }
 
 /* En-tête Create Your Story */
 
-.post_message .now-character-sheet .masthead {
+:is(.post_message, .preview-shell) .now-character-sheet .masthead {
     color: var(--ephost);
 }
 
 /* Symbole de l'en-tête et badge Fiche de présentation */
 
-.post_message .now-character-sheet .masthead .mark,
-.post_message .now-character-sheet .label-line span {
+:is(.post_message, .preview-shell) .now-character-sheet .masthead .mark,
+:is(.post_message, .preview-shell) .now-character-sheet .label-line span {
     background: var(--accentClr);
     color: var(--contrast);
 }
 
 /* Séparateur de l'en-tête */
 
-.post_message .now-character-sheet .label-line:after {
+:is(.post_message, .preview-shell) .now-character-sheet .label-line:after {
     background: var(--border1);
 }
 
 /* Container intérieur */
 
-.post_message .now-character-sheet .inside {
+:is(.post_message, .preview-shell) .now-character-sheet .inside {
     background: var(--neutral);
 }
 
@@ -1040,7 +1040,7 @@
 
 /* Avatar */
 
-.post_message .now-character-sheet .avatar {
+:is(.post_message, .preview-shell) .now-character-sheet .avatar {
     background: var(--neutralDark);
     border: 3px solid var(--border1);
     color: var(--accentClrDark);
@@ -1048,13 +1048,13 @@
 
 /* Monogramme en l'absence d'avatar */
 
-.post_message .now-character-sheet .avatar .monogram {
+:is(.post_message, .preview-shell) .now-character-sheet .avatar .monogram {
     color: var(--accentClrDark);
 }
 
 /* Nom du personnage */
 
-.post_message .now-character-sheet .hero h1 {
+:is(.post_message, .preview-shell) .now-character-sheet .hero h1 {
     color: var(--ephost);
     font-family: 'Barlow Semi Condensed', var(--font3), sans-serif;
     font-weight: 600;
@@ -1063,45 +1063,45 @@
 
 /* Situation professionnelle et universitaire */
 
-.post_message .now-character-sheet .sub {
+:is(.post_message, .preview-shell) .now-character-sheet .sub {
     color: var(--title-color);
 }
 
 /* Faceclaim */
 
-.post_message .now-character-sheet .face {
+:is(.post_message, .preview-shell) .now-character-sheet .face {
     color: var(--textColor);
 }
 
 /* Intitulés des informations */
 
-.post_message .now-character-sheet .identity dt {
+:is(.post_message, .preview-shell) .now-character-sheet .identity dt {
     color: var(--accentClrDark);
 }
 
 /* Valeurs des informations */
 
-.post_message .now-character-sheet .identity dd {
+:is(.post_message, .preview-shell) .now-character-sheet .identity dd {
     color: var(--textColor);
 }
 
 /* Badge nature */
 
-.post_message .now-character-sheet .chip {
+:is(.post_message, .preview-shell) .now-character-sheet .chip {
     background: color-mix(in srgb, var(--deep-color5) 30%, var(--neutral));
     color: var(--title-color);
 }
 
 /* Badge origine */
 
-.post_message .now-character-sheet .chip.teal {
+:is(.post_message, .preview-shell) .now-character-sheet .chip.teal {
     background: color-mix(in srgb, var(--deep-color2) 30%, var(--neutral));
     color: var(--equilox);
 }
 
 /* Badge âge */
 
-.post_message .now-character-sheet .chip.gold {
+:is(.post_message, .preview-shell) .now-character-sheet .chip.gold {
     background: color-mix(in srgb, var(--deep-color3) 30%, var(--neutral));
     color: var(--ephost);
 }
@@ -1113,28 +1113,28 @@
 
 /* Séparateurs de la navigation */
 
-.post_message .now-character-sheet .nav {
+:is(.post_message, .preview-shell) .now-character-sheet .nav {
     border-color: var(--border1);
 }
 
 /* Onglets inactifs */
 
-.post_message .now-character-sheet .nav a {
+:is(.post_message, .preview-shell) .now-character-sheet .nav a {
     background: var(--neutralDark);
     color: var(--textColor);
 }
 
 /* Onglets au survol */
 
-.post_message .now-character-sheet .nav a:hover,
-.post_message .now-character-sheet .nav a:focus-visible {
+:is(.post_message, .preview-shell) .now-character-sheet .nav a:hover,
+:is(.post_message, .preview-shell) .now-character-sheet .nav a:focus-visible {
     background: var(--accentClr);
     color: var(--contrast);
 }
 
 /* Onglet actif */
 
-.post_message .now-character-sheet.now-tabs-ready .nav a[aria-selected="true"] {
+:is(.post_message, .preview-shell) .now-character-sheet.now-tabs-ready .nav a[aria-selected="true"] {
     background: var(--accentClr);
     color: var(--contrast);
     border-color: var(--accentClrDark);
@@ -1142,14 +1142,14 @@
 
 /* Titres des sections */
 
-.post_message .now-character-sheet .section-title,
-.post_message .now-character-sheet .section-title .symbol {
+:is(.post_message, .preview-shell) .now-character-sheet .section-title,
+:is(.post_message, .preview-shell) .now-character-sheet .section-title .symbol {
     color: var(--ephost);
 }
 
 /* Séparateur des titres de section */
 
-.post_message .now-character-sheet .section-title:after {
+:is(.post_message, .preview-shell) .now-character-sheet .section-title:after {
     background: var(--border1);
 }
 
@@ -1158,7 +1158,7 @@
    FICHE DE PRÉSENTATION — PIED DE FICHE
 ========================================= */
 
-.post_message .now-character-sheet .footer {
+:is(.post_message, .preview-shell) .now-character-sheet .footer {
     color: var(--ephost);
     border-color: var(--border1);
 }
@@ -1169,36 +1169,36 @@
 
 /* Intitulés de l'identité */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .identity dt {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .identity dt {
     color: var(--revaccClr);
 }
 
 /* Badge nature */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .chip {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .chip {
     background: color-mix(in srgb, var(--deep-color5) 45%, var(--neutral));
     color: var(--ephost);
 }
 
 /* Badge origine */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .chip.teal {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .chip.teal {
     background: color-mix(in srgb, var(--deep-color2) 45%, var(--neutral));
     color: var(--equilox);
 }
 
 /* Badge âge */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .chip.gold {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .chip.gold {
     background: color-mix(in srgb, var(--deep-color3) 45%, var(--neutral));
     color: var(--ephost);
 }
 
 /* Onglet actif et survol */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .nav a:hover,
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .nav a:focus-visible,
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *).now-tabs-ready .nav a[aria-selected="true"] {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .nav a:hover,
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .nav a:focus-visible,
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *).now-tabs-ready .nav a[aria-selected="true"] {
     background: var(--revaccClr);
     color: var(--neutral);
     border-color: var(--revaccClr);
@@ -1206,8 +1206,8 @@
 
 /* Symbole et badge de l'enveloppe générale */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .masthead .mark,
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .label-line span {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .masthead .mark,
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .label-line span {
     background: color-mix(in srgb, var(--contrastLighter) 60%, var(--contrast));
     color: var(--neutral);
 }
@@ -1218,7 +1218,7 @@
 
 /* Apparence générale */
 
-.post_message .now-character-sheet .card {
+:is(.post_message, .preview-shell) .now-character-sheet .card {
     background: var(--neutralDark);
     color: var(--textColor);
     --accent: var(--ephost);
@@ -1226,84 +1226,84 @@
 
 /* Carte violette */
 
-.post_message .now-character-sheet .card.purple {
+:is(.post_message, .preview-shell) .now-character-sheet .card.purple {
     background: color-mix(in srgb, var(--deep-color5) 25%, var(--neutral));
     --accent: var(--title-color);
 }
 
 /* Carte turquoise */
 
-.post_message .now-character-sheet .card.teal {
+:is(.post_message, .preview-shell) .now-character-sheet .card.teal {
     background: color-mix(in srgb, var(--deep-color2) 25%, var(--neutral));
     --accent: var(--equilox);
 }
 
 /* Carte verte */
 
-.post_message .now-character-sheet .card.green {
+:is(.post_message, .preview-shell) .now-character-sheet .card.green {
     background: color-mix(in srgb, var(--deep-color4) 25%, var(--neutral));
     --accent: var(--elathran);
 }
 
 /* Carte dorée */
 
-.post_message .now-character-sheet .card.gold {
+:is(.post_message, .preview-shell) .now-character-sheet .card.gold {
     background: color-mix(in srgb, var(--deep-color3) 25%, var(--neutral));
     --accent: var(--ephost);
 }
 
 /* Carte rose */
 
-.post_message .now-character-sheet .card.rose {
+:is(.post_message, .preview-shell) .now-character-sheet .card.rose {
     background: color-mix(in srgb, var(--deep-color) 25%, var(--neutral));
     --accent: var(--accentClrDark);
 }
 
 /* Carte bleue */
 
-.post_message .now-character-sheet .card.blue {
+:is(.post_message, .preview-shell) .now-character-sheet .card.blue {
     background: color-mix(in srgb, var(--light-grey) 65%, var(--neutral));
     --accent: color-mix(in srgb, var(--equilox), var(--title-color));
 }
 
 /* Carte neutre */
 
-.post_message .now-character-sheet .card.muted {
+:is(.post_message, .preview-shell) .now-character-sheet .card.muted {
     background: var(--neutralDarker);
     --accent: var(--textColor);
 }
 
 /* Titres et intitulés des champs */
 
-.post_message .now-character-sheet .card h3,
-.post_message .now-character-sheet .card .fieldlist dt,
-.post_message .now-character-sheet .card .facts dt {
+:is(.post_message, .preview-shell) .now-character-sheet .card h3,
+:is(.post_message, .preview-shell) .now-character-sheet .card .fieldlist dt,
+:is(.post_message, .preview-shell) .now-character-sheet .card .facts dt {
     color: var(--accent);
     opacity: 1;
 }
 
 /* Valeurs des champs */
 
-.post_message .now-character-sheet .card .fieldlist dd,
-.post_message .now-character-sheet .card .facts dd {
+:is(.post_message, .preview-shell) .now-character-sheet .card .fieldlist dd,
+:is(.post_message, .preview-shell) .now-character-sheet .card .facts dd {
     color: var(--textColor);
 }
 
 /* Blocs d'informations imbriqués */
 
-.post_message .now-character-sheet .reviewinstrument,
-.post_message .now-character-sheet .petentry {
+:is(.post_message, .preview-shell) .now-character-sheet .reviewinstrument,
+:is(.post_message, .preview-shell) .now-character-sheet .petentry {
     background: color-mix(in srgb, var(--neutral) 45%, transparent);
 }
 
 /* Blocs dépliables */
 
-.post_message .now-character-sheet .card details {
+:is(.post_message, .preview-shell) .now-character-sheet .card details {
     background: var(--neutral);
     color: var(--textColor);
 }
 
-.post_message .now-character-sheet .card summary {
+:is(.post_message, .preview-shell) .now-character-sheet .card summary {
     color: var(--accent);
 }
 
@@ -1314,13 +1314,13 @@
 
 /* Carte rose */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .card.rose {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .card.rose {
     --accent: var(--revaccClr);
 }
 
 /* Carte dorée */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .card.gold {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .card.gold {
     --accent: color-mix(in srgb, var(--deep-color3) 20%, var(--contrast));
 }
 
@@ -1331,7 +1331,7 @@
 
 /* Segments vides — deux modes */
 
-.post_message .now-character-sheet .skill .bar i:not(.on) {
+:is(.post_message, .preview-shell) .now-character-sheet .skill .bar i:not(.on) {
     background: var(--border1);
 }
 
@@ -1342,31 +1342,31 @@
 
 /* Familles bleues */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-blue {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .skill.family-blue {
     --family-color: #405D75;
 }
 
 /* Familles turquoise */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-teal {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .skill.family-teal {
     --family-color: var(--elathran);
 }
 
 /* Familles dorées */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-gold {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .skill.family-gold {
     --family-color: #795522;
 }
 
 /* Familles violettes */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill.family-purple {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .skill.family-purple {
     --family-color: var(--title-color);
 }
 
 /* Intitulés des niveaux de maîtrise */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .skill small {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .skill small {
     color: var(--textColor);
 }
 
@@ -1377,27 +1377,27 @@
 
 /* Intitulés des années universitaires */
 
-.post_message .now-character-sheet .tabletitle {
+:is(.post_message, .preview-shell) .now-character-sheet .tabletitle {
     color: var(--ephost);
     border-bottom-color: var(--border1);
 }
 
 /* Lignes de séparation */
 
-.post_message .now-character-sheet .courses th,
-.post_message .now-character-sheet .courses td {
+:is(.post_message, .preview-shell) .now-character-sheet .courses th,
+:is(.post_message, .preview-shell) .now-character-sheet .courses td {
     border-bottom-color: var(--border1);
 }
 
 /* En-têtes des colonnes */
 
-.post_message .now-character-sheet .courses th {
+:is(.post_message, .preview-shell) .now-character-sheet .courses th {
     color: var(--textColorAccent);
 }
 
 /* Intitulés des matières */
 
-.post_message .now-character-sheet .courses td {
+:is(.post_message, .preview-shell) .now-character-sheet .courses td {
     color: var(--textColor);
 }
 
@@ -1408,13 +1408,13 @@
 
 /* Matières obligatoires */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .courses .status.required {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .courses .status.required {
     color: #795522;
 }
 
 /* Matières facultatives suivies */
 
-.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .courses .status.optional {
+:is(.post_message, .preview-shell) .now-character-sheet:not([data-color-scheme="dark"] *, :where(html[data-theme="dark"] .preview-shell) *) .courses .status.optional {
     color: var(--equilox);
 }
 
@@ -1424,18 +1424,18 @@
 
 /* Ligne verticale */
 
-.post_message .now-character-sheet .timeline {
+:is(.post_message, .preview-shell) .now-character-sheet .timeline {
     border-left-color: var(--border1);
 }
 
 /* Repères chronologiques */
 
-.post_message .now-character-sheet .timeline .event::before {
+:is(.post_message, .preview-shell) .now-character-sheet .timeline .event::before {
     background: var(--accent);
 }
 
 /* Dates des événements */
 
-.post_message .now-character-sheet .timeline .event b {
+:is(.post_message, .preview-shell) .now-character-sheet .timeline .event b {
     color: var(--accent);
 }
