@@ -299,3 +299,12 @@ html[data-theme="light"] {
 .course-status.optional {
     color: var(--course-optional);
 }
+
+
+/* =========================================
+   CREATE YOUR STORY — RÉVISION DU BROUILLON
+========================================= */
+
+.review .valcard label {
+    font-size: 14px;
+}
