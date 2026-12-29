@@ -502,3 +502,25 @@
 .post_message .now-character-sheet:not([data-color-scheme="dark"] *) .courses .status.optional {
     color: var(--equilox);
 }
+
+/* =========================================
+   FICHE DE PRÉSENTATION — FRISE CHRONOLOGIQUE
+========================================= */
+
+/* Ligne verticale */
+
+.post_message .now-character-sheet .timeline {
+    border-left-color: var(--border1);
+}
+
+/* Repères chronologiques */
+
+.post_message .now-character-sheet .timeline .event::before {
+    background: var(--accent);
+}
+
+/* Dates des événements */
+
+.post_message .now-character-sheet .timeline .event b {
+    color: var(--accent);
+}
