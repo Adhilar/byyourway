@@ -120,15 +120,22 @@
 }
 
 
-/* Contraste supplémentaire en mode clair */
+/* Couleurs des familles — mode clair */
 
-.now-magic-bar i.on {
-    box-shadow: inset 0 0 0 1px
-        rgb(0 0 0 / 20%);
+.now-magic-profile .now-magic-blue:not([data-color-scheme="dark"] *) {
+    --magic-color: #405D75;
 }
 
-[data-color-scheme="dark"] .now-magic-bar i.on {
-    box-shadow: none;
+.now-magic-profile .now-magic-teal:not([data-color-scheme="dark"] *) {
+    --magic-color: var(--elathran);
+}
+
+.now-magic-profile .now-magic-gold:not([data-color-scheme="dark"] *) {
+    --magic-color: #795522;
+}
+
+.now-magic-profile .now-magic-purple:not([data-color-scheme="dark"] *) {
+    --magic-color: var(--title-color);
 }
 
 
