@@ -297,3 +297,114 @@
     background: color-mix(in srgb, var(--contrastLighter) 60%, var(--contrast));
     color: var(--neutral);
 }
+
+/* =========================================
+   FICHE DE PRÉSENTATION — CARTES THÉMATIQUES
+========================================= */
+
+/* Apparence générale */
+
+.post_message .now-character-sheet .card {
+    background: var(--neutralDark);
+    color: var(--textColor);
+    --accent: var(--ephost);
+}
+
+/* Carte violette */
+
+.post_message .now-character-sheet .card.purple {
+    background: color-mix(in srgb, var(--deep-color5) 25%, var(--neutral));
+    --accent: var(--title-color);
+}
+
+/* Carte turquoise */
+
+.post_message .now-character-sheet .card.teal {
+    background: color-mix(in srgb, var(--deep-color2) 25%, var(--neutral));
+    --accent: var(--equilox);
+}
+
+/* Carte verte */
+
+.post_message .now-character-sheet .card.green {
+    background: color-mix(in srgb, var(--deep-color4) 25%, var(--neutral));
+    --accent: var(--elathran);
+}
+
+/* Carte dorée */
+
+.post_message .now-character-sheet .card.gold {
+    background: color-mix(in srgb, var(--deep-color3) 25%, var(--neutral));
+    --accent: var(--ephost);
+}
+
+/* Carte rose */
+
+.post_message .now-character-sheet .card.rose {
+    background: color-mix(in srgb, var(--deep-color) 25%, var(--neutral));
+    --accent: var(--accentClrDark);
+}
+
+/* Carte bleue */
+
+.post_message .now-character-sheet .card.blue {
+    background: color-mix(in srgb, var(--light-grey) 65%, var(--neutral));
+    --accent: color-mix(in srgb, var(--equilox), var(--title-color));
+}
+
+/* Carte neutre */
+
+.post_message .now-character-sheet .card.muted {
+    background: var(--neutralDarker);
+    --accent: var(--textColor);
+}
+
+/* Titres et intitulés des champs */
+
+.post_message .now-character-sheet .card h3,
+.post_message .now-character-sheet .card .fieldlist dt,
+.post_message .now-character-sheet .card .facts dt {
+    color: var(--accent);
+    opacity: 1;
+}
+
+/* Valeurs des champs */
+
+.post_message .now-character-sheet .card .fieldlist dd,
+.post_message .now-character-sheet .card .facts dd {
+    color: var(--textColor);
+}
+
+/* Blocs d'informations imbriqués */
+
+.post_message .now-character-sheet .reviewinstrument {
+    background: color-mix(in srgb, var(--neutral) 45%, transparent);
+}
+
+/* Blocs dépliables */
+
+.post_message .now-character-sheet .card details {
+    background: var(--neutral);
+    color: var(--textColor);
+}
+
+.post_message .now-character-sheet .card summary {
+    color: var(--accent);
+}
+
+
+/* =========================================
+   CARTES — AJUSTEMENTS DU MODE CLAIR
+========================================= */
+
+/* Carte rose */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .card.rose {
+    --accent: var(--revaccClr);
+}
+
+/* Carte dorée */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .card.gold {
+    --accent: color-mix(in srgb, var(--deep-color3) 20%, var(--contrast));
+}
