@@ -245,3 +245,44 @@
     color: var(--ephost);
     border-color: var(--border1);
 }
+
+/* =========================================
+   FICHE DE PRÉSENTATION — CONTRASTES CLAIRS
+========================================= */
+
+/* Intitulés de l'identité */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .identity dt {
+    color: var(--revaccClr);
+}
+
+/* Badge nature */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .chip {
+    background: color-mix(in srgb, var(--deep-color5) 45%, var(--neutral));
+    color: var(--ephost);
+}
+
+/* Badge origine */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .chip.teal {
+    background: color-mix(in srgb, var(--deep-color2) 45%, var(--neutral));
+    color: var(--equilox);
+}
+
+/* Badge âge */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .chip.gold {
+    background: color-mix(in srgb, var(--deep-color3) 45%, var(--neutral));
+    color: var(--ephost);
+}
+
+/* Onglet actif et survol */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .nav a:hover,
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .nav a:focus-visible,
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *).now-tabs-ready .nav a[aria-selected="true"] {
+    background: var(--revaccClr);
+    color: var(--neutral);
+    border-color: var(--revaccClr);
+}
