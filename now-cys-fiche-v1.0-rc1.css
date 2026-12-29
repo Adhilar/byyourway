@@ -289,3 +289,11 @@
     color: var(--neutral);
     border-color: var(--revaccClr);
 }
+
+/* Symbole et badge de l'enveloppe générale */
+
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .masthead .mark,
+.post_message .now-character-sheet:not([data-color-scheme="dark"] *) .label-line span {
+    background: var(--revaccClr);
+    color: var(--neutral);
+}
