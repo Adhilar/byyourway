@@ -67,3 +67,181 @@
 .now-character-sheet.now-tabs-ready .section {
     margin-top: 20px;
 }
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — ENVELOPPE
+========================================= */
+
+/* Fond général */
+
+.post_message .now-character-sheet {
+    background: transparent;
+    color-scheme: inherit;
+}
+
+/* Cadre extérieur */
+
+.post_message .now-character-sheet .frame {
+    background: var(--neutralDark);
+    border-color: var(--border1);
+}
+
+/* En-tête Create Your Story */
+
+.post_message .now-character-sheet .masthead {
+    color: var(--ephost);
+}
+
+/* Symbole de l'en-tête */
+
+.post_message .now-character-sheet .masthead .mark {
+    background: var(--accentClr);
+    color: var(--contrast);
+}
+
+/* Badge Fiche de présentation */
+
+.post_message .now-character-sheet .label-line span {
+    background: var(--accentClr);
+    color: var(--contrast);
+}
+
+/* Séparateur de l'en-tête */
+
+.post_message .now-character-sheet .label-line:after {
+    background: var(--border1);
+}
+
+/* Container intérieur */
+
+.post_message .now-character-sheet .inside {
+    background: var(--neutral);
+}
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — IDENTITÉ
+========================================= */
+
+/* Avatar */
+
+.post_message .now-character-sheet .avatar {
+    background: var(--neutralDark);
+    border: 3px solid var(--border1);
+    color: var(--accentClrDark);
+}
+
+/* Monogramme en l'absence d'avatar */
+
+.post_message .now-character-sheet .avatar .monogram {
+    color: var(--accentClrDark);
+}
+
+/* Nom du personnage */
+
+.post_message .now-character-sheet .hero h1 {
+    color: var(--ephost);
+}
+
+/* Situation professionnelle et universitaire */
+
+.post_message .now-character-sheet .sub {
+    color: var(--title-color);
+}
+
+/* Faceclaim */
+
+.post_message .now-character-sheet .face {
+    color: var(--textColor);
+}
+
+/* Intitulés des informations */
+
+.post_message .now-character-sheet .identity dt {
+    color: var(--accentClrDark);
+}
+
+/* Valeurs des informations */
+
+.post_message .now-character-sheet .identity dd {
+    color: var(--textColor);
+}
+
+/* Badge nature */
+
+.post_message .now-character-sheet .chip {
+    background: color-mix(in srgb, var(--deep-color5) 30%, var(--neutral));
+    color: var(--title-color);
+}
+
+/* Badge origine */
+
+.post_message .now-character-sheet .chip.teal {
+    background: color-mix(in srgb, var(--deep-color2) 30%, var(--neutral));
+    color: var(--equilox);
+}
+
+/* Badge âge */
+
+.post_message .now-character-sheet .chip.gold {
+    background: color-mix(in srgb, var(--deep-color3) 30%, var(--neutral));
+    color: var(--ephost);
+}
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — ONGLETS
+========================================= */
+
+/* Séparateurs de la navigation */
+
+.post_message .now-character-sheet .nav {
+    border-color: var(--border1);
+}
+
+/* Onglets inactifs */
+
+.post_message .now-character-sheet .nav a {
+    background: var(--neutralDark);
+    color: var(--textColor);
+}
+
+/* Onglets au survol */
+
+.post_message .now-character-sheet .nav a:hover,
+.post_message .now-character-sheet .nav a:focus-visible {
+    background: var(--accentClr);
+    color: var(--contrast);
+}
+
+/* Onglet actif */
+
+.post_message .now-character-sheet.now-tabs-ready .nav a[aria-selected="true"] {
+    background: var(--accentClr);
+    color: var(--contrast);
+    border-color: var(--accentClrDark);
+}
+
+/* Titres des sections */
+
+.post_message .now-character-sheet .section-title,
+.post_message .now-character-sheet .section-title .symbol {
+    color: var(--ephost);
+}
+
+/* Séparateur des titres de section */
+
+.post_message .now-character-sheet .section-title:after {
+    background: var(--border1);
+}
+
+
+/* =========================================
+   FICHE DE PRÉSENTATION — PIED DE FICHE
+========================================= */
+
+.post_message .now-character-sheet .footer {
+    color: var(--ephost);
+    border-color: var(--border1);
+}
