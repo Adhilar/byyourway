@@ -1804,6 +1804,14 @@
     --art-color: #a6a2c9;
 }
 
+.now-annexe [data-art-tone="silver"] {
+    --art-color: #c6c6ce;
+}
+
+.now-annexe .now-skill[data-art-tone="silver"] {
+    --skill-color: var(--art-ink, var(--art-color));
+}
+
 .now-annexe [data-art-tone] {
     --now-card-accent: var(--art-color);
     --art-ink: color-mix(in srgb, var(--art-color) 40%, var(--now-ink));
