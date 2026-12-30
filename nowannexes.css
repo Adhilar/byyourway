@@ -4361,3 +4361,21 @@
         justify-content: center;
     }
 }
+
+
+/* SEVEN HOUSES — Emblèmes officiels */
+
+.houses.house-profile .now-head-icon .house-emblem-img {
+    display: block;
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.houses.house-profile .house-emblem .house-emblem-img {
+    display: block;
+    width: 88%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
