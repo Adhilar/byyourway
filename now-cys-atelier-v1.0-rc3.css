@@ -351,3 +351,60 @@ html[data-theme="light"] .skillbox.magic-teal, html[data-theme="light"] .choice.
 html[data-theme="light"] .skillbox.magic-silver, html[data-theme="light"] .choice.magic-silver { --magic-ink: #565661; }
  .skillbox[class*="magic-"], .choice[class*="magic-"] { color: var(--magic-ink); background: color-mix(in srgb, var(--magic-base) 12%, var(--surface)); }
 .choice[class*="magic-"]:has(input:checked) { border-color: var(--magic-ink); background: color-mix(in srgb, var(--magic-base) 20%, var(--surface)); box-shadow: inset 0 0 0 1px var(--magic-ink); }
+
+/* RC3.2 — Liens de consultation */
+.cys-reference-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+
+/* RC3.2 — Top / Bottom, hors de la fiche publiée */
+.cys-scroll-controls {
+    position: fixed;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 5;
+}
+.cys-scroll-button {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 30px;
+    padding: 0;
+    color: var(--gold);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    box-shadow: 0 2px 8px #0002;
+}
+.cys-scroll-button:hover {
+    color: var(--gold2);
+    background: var(--gold-bg);
+    border-color: var(--gold);
+}
+.cys-scroll-button:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+}
+/* Préserver le contenu à droite sur les écrans sans marge latérale. */
+@media (min-width: 761px) and (max-width: 1224px) {
+    .layout { padding-right: 62px; }
+}
+/* Deux cibles tactiles, accessibles sans réduire la largeur de la fiche. */
+@media (max-width: 760px) {
+    body { padding-bottom: 62px; }
+    .cys-scroll-controls {
+        top: auto;
+        right: max(10px, env(safe-area-inset-right));
+        bottom: max(10px, env(safe-area-inset-bottom));
+        transform: none;
+        flex-direction: row;
+    }
+    .cys-scroll-button { width: 44px; height: 44px; }
+    .toast { bottom: max(64px, calc(env(safe-area-inset-bottom) + 54px)); }
+}
