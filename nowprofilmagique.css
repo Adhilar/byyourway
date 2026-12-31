@@ -101,41 +101,77 @@
 }
 
 
-/* Couleurs des familles */
+/* ========================================
+   COULEURS DES FAMILLES MAGIQUES
+   ======================================== */
+
+/* Mode clair */
 
 .now-magic-blue {
-    --magic-color: #A5BDD0;
-}
-
-.now-magic-teal {
-    --magic-color: #A4C6BA;
-}
-
-.now-magic-gold {
-    --magic-color: #EDC991;
-}
-
-.now-magic-purple {
-    --magic-color: #C3AFD8;
-}
-
-
-/* Couleurs des familles — mode clair */
-
-.now-magic-profile .now-magic-blue:not([data-color-scheme="dark"] *) {
     --magic-color: #405D75;
 }
 
-.now-magic-profile .now-magic-teal:not([data-color-scheme="dark"] *) {
-    --magic-color: var(--elathran);
+.now-magic-amber {
+    --magic-color: #815026;
 }
 
-.now-magic-profile .now-magic-gold:not([data-color-scheme="dark"] *) {
-    --magic-color: #795522;
+.now-magic-green {
+    --magic-color: #386458;
 }
 
-.now-magic-profile .now-magic-purple:not([data-color-scheme="dark"] *) {
-    --magic-color: var(--title-color);
+.now-magic-violet {
+    --magic-color: #615080;
+}
+
+.now-magic-rose {
+    --magic-color: #87445D;
+}
+
+.now-magic-gold {
+    --magic-color: #725A2B;
+}
+
+.now-magic-teal {
+    --magic-color: #36676C;
+}
+
+.now-magic-silver {
+    --magic-color: #565661;
+}
+
+
+/* Mode sombre */
+
+[data-color-scheme="dark"] .now-magic-blue {
+    --magic-color: #8BA9BD;
+}
+
+[data-color-scheme="dark"] .now-magic-amber {
+    --magic-color: #CE9B6D;
+}
+
+[data-color-scheme="dark"] .now-magic-green {
+    --magic-color: #86B5A4;
+}
+
+[data-color-scheme="dark"] .now-magic-violet {
+    --magic-color: #B0A0D2;
+}
+
+[data-color-scheme="dark"] .now-magic-rose {
+    --magic-color: #CE8A9E;
+}
+
+[data-color-scheme="dark"] .now-magic-gold {
+    --magic-color: #C9AE7B;
+}
+
+[data-color-scheme="dark"] .now-magic-teal {
+    --magic-color: #82B7BA;
+}
+
+[data-color-scheme="dark"] .now-magic-silver {
+    --magic-color: #C6C6CE;
 }
 
 
@@ -264,15 +300,6 @@
     font-family: var(--font);
     font-size: 13px;
     font-weight: 600;
-    color: color-mix(
-        in srgb,
-        var(--magic-color) 40%,
-        #252525
-    );
-}
-
-[data-color-scheme="dark"]
-.now-magic-editor-field dt label {
     color: var(--magic-color);
 }
 
