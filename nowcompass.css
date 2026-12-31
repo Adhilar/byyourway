@@ -1,0 +1,274 @@
+/* ==================================================
+   NAECRA OTHERWHERE — THE NAECRAN COMPASS
+   Dorhaven Directory v1.0
+   ================================================== */
+
+/* 01 — Palette : clair par défaut, sombre selon le forum */
+.msg-admin.now-compass {
+    --nc-panel: #eee7eb;
+    --nc-surface: #f0eae8;
+    --nc-entry: #f7f1f2;
+    --nc-border: #d6c7d1;
+    --nc-ink: var(--textColor, #493c49);
+    --nc-muted: #705f70;
+    --nc-accent: var(--ephost, #5a4059);
+    --nc-trim: #c8b7d0;
+    --nc-origin-bg: #e9ddcb;
+    --nc-origin-ink: #755724;
+    --nc-member-bg: #d9e5d9;
+    --nc-member-ink: #3f644a;
+    --nc-empty: #756675;
+    box-sizing: border-box;
+    background: var(--nc-panel);
+    border: 1px solid var(--nc-border);
+    color: var(--nc-ink);
+    font: inherit;
+    border-radius: 7px;
+    padding: 18px;
+}
+[data-color-scheme="dark"] .msg-admin.now-compass,
+.msg-admin.now-compass[data-color-scheme="dark"] {
+    --nc-panel: #201923;
+    --nc-surface: #151219;
+    --nc-entry: #251e28;
+    --nc-border: #463849;
+    --nc-ink: var(--textColor, #d9cddb);
+    --nc-muted: #bcabbc;
+    --nc-accent: var(--ephost, #d4ab99);
+    --nc-trim: #51313f;
+    --nc-origin-bg: #413631;
+    --nc-origin-ink: #e2c49b;
+    --nc-member-bg: #293b32;
+    --nc-member-ink: #b7d1b5;
+    --nc-empty: #ada0af;
+}
+.now-compass *, .now-compass *::before, .now-compass *::after {
+    box-sizing: border-box;
+}
+
+/* 02 — En-tête et corps communs */
+.now-compass .nc-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 0 14px;
+    margin: 0 0 16px;
+    border-bottom: 1px solid var(--nc-border);
+}
+.now-compass .nc-head-icon {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 6px;
+    background: var(--nc-trim);
+    color: var(--nc-accent);
+}
+.now-compass .nc-title {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--nc-accent);
+    font: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.now-compass .nc-subtitle {
+    color: var(--nc-muted);
+    font-size: 11px;
+    line-height: 1.4;
+    margin-top: 4px;
+    letter-spacing: .25px;
+}
+.now-compass .nc-content {
+    background: var(--nc-surface);
+    border-radius: 5px;
+    padding: 18px;
+    color: var(--nc-ink);
+    font-size: 14px;
+    line-height: 1.52;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+.now-compass .nc-content > p {
+    margin: 0 0 12px;
+}
+/* La balise [code] native conserve son propre CSS Forumactif. */
+
+/* 03 — Domaines d'activité */
+.now-compass .nc-domain {
+    --nc-tone: var(--nc-tone-light, var(--nc-accent));
+    margin: 0 0 19px;
+}
+[data-color-scheme="dark"] .now-compass .nc-domain,
+.now-compass[data-color-scheme="dark"] .nc-domain {
+    --nc-tone: var(--nc-tone-dark, var(--nc-accent));
+}
+.now-compass .nc-domain:last-child { margin-bottom: 0; }
+.now-compass .nc-domain-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 9px;
+    padding: 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: var(--nc-tone);
+    text-transform: none;
+    letter-spacing: normal;
+}
+.now-compass .nc-domain-title::after {
+    content: "";
+    height: 1px;
+    min-width: 10px;
+    flex: 1;
+    background: var(--nc-tone);
+    opacity: .24;
+}
+.now-compass .nc-entries { display: grid; gap: 5px; }
+
+/* 04 — Fiche d'une structure */
+.now-compass .nc-entry {
+    background: var(--nc-entry);
+    padding: 10px 13px;
+    border-radius: 4px;
+    min-width: 0;
+}
+.now-compass .nc-entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+.now-compass .nc-name {
+    min-width: 0;
+    margin: 0;
+    color: var(--nc-ink);
+    font-size: 14px;
+    line-height: 1.35;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+.now-compass .nc-origin {
+    flex-shrink: 0;
+    color: var(--nc-origin-ink);
+    background: var(--nc-origin-bg);
+    font-size: 10px;
+    line-height: 1.3;
+    padding: 4px 7px;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+.now-compass .nc-origin.nc-member {
+    color: var(--nc-member-ink);
+    background: var(--nc-member-bg);
+}
+.now-compass .nc-location {
+    font-size: 12px;
+    color: var(--nc-muted);
+    margin: 3px 0 0;
+}
+.now-compass .nc-location span { color: var(--nc-tone); font-weight: 700; }
+.now-compass .nc-desc {
+    margin: 3px 0 0;
+    color: var(--nc-ink);
+    font-size: 13px;
+}
+.now-compass .nc-empty {
+    font-size: 12px;
+    color: var(--nc-empty);
+    font-style: italic;
+    margin: 1px 0 0;
+    padding: 0 2px;
+}
+
+/* 05 — Détail des composantes de Haldhöm */
+.now-compass .nc-components {
+    font-size: 12px;
+    margin: 8px 0 0;
+    color: var(--nc-muted);
+    border-top: 1px solid var(--nc-border);
+    padding-top: 7px;
+}
+.now-compass .nc-components summary {
+    cursor: pointer;
+    color: var(--nc-tone);
+    font-weight: 700;
+}
+.now-compass .nc-components p { margin: 6px 0; }
+.now-compass .nc-components summary:focus-visible {
+    outline: 2px solid var(--nc-tone);
+    outline-offset: 3px;
+}
+
+/* 06 — Icônes réutilisées des annexes NOW */
+.now-compass .nc-icon {
+    display: inline-block;
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    background: currentColor;
+    -webkit-mask: var(--nc-mask) center / contain no-repeat;
+    mask: var(--nc-mask) center / contain no-repeat;
+}
+.now-compass .nc-head-icon .nc-icon { width: 24px; height: 24px; }
+.now-compass [data-compass-icon="academy-cpu"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='5' width='14' height='14' rx='2'/%3E%3Crect x='9' y='9' width='6' height='6'/%3E%3Cpath d='M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="academy-hammer"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 18 9-9 3 3-9 9-3-3ZM9 6l4-4 9 9-4 4-9-9Z'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="academy-palette"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 0 0 0 18h2a2 2 0 0 0 1-4 2 2 0 0 1 1-4h3a2 2 0 0 0 2-2c0-5-4-8-9-8ZM7 9h.01M11 6h.01M16 7h.01M6 14h.01'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="art-sprout"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22V11M12 14C4 14 2 8 2 4c7 0 11 3 10 10ZM12 11C12 4 16 2 22 2c0 6-4 10-10 9ZM5 22h14'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="book"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14M3 4h3a6 6 0 0 1 6 3 6 6 0 0 1 6-3h3v15h-4a6 6 0 0 0-5 2 6 6 0 0 0-5-2H3z'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="compass"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m16 8-2.5 5.5L8 16l2.5-5.5z'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="dorhaven-coffee"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9h13v5a6 6 0 0 1-6 6 7 7 0 0 1-7-6zM17 10h2a3 3 0 0 1 0 6h-2M3 22h18M8 2v4m5-4v4'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="dorhaven-graduation"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 9 10-5 10 5-10 5zM6 11v6c3 3 9 3 12 0v-6m4-2v7'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="dorhaven-landmark"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 9 10-6 10 6H2m2 12h16M6 11v7m6-7v7m6-7v7'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="dorhaven-medical"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4h18v16H3zM12 8v8m-4-4h8'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="dorhaven-people"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='7' r='3'/%3E%3Cpath d='M2 21v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 4 5v2'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="dorhaven-tram"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='3' width='14' height='15' rx='3'/%3E%3Cpath d='M5 11h14m-7-8v8M8 21l2-3m6 3-2-3M8 15h.01M16 15h.01'/%3E%3C/svg%3E");
+}
+.now-compass [data-compass-icon="pulse-trophy"] {
+    --nc-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3h8v7a4 4 0 0 1-8 0zM8 5H3v2a5 5 0 0 0 5 5m8-7h5v2a5 5 0 0 1-5 5M12 14v6m-5 1h10'/%3E%3C/svg%3E");
+}
+
+
+/* 07 — Petits écrans */
+@media (max-width: 550px) {
+    .msg-admin.now-compass { padding: 12px; }
+    .now-compass .nc-content { padding: 12px; }
+    .now-compass .nc-title { font-size: 15px; letter-spacing: .8px; }
+    .now-compass .nc-entry { padding: 10px; }
+    .now-compass .nc-entry-head { gap: 6px; flex-wrap: wrap; }
+    .now-compass .nc-name { font-size: 13px; flex: 1 1 140px; }
+    .now-compass .nc-origin { font-size: 9px; padding: 3px 5px; margin-left: auto; }
+}
