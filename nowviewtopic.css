@@ -525,6 +525,11 @@
     background: var(--rgbback);
 }
 
+/* Fond transparent pour les messages administratifs */
+.post_content:has(.post_message .msg-admin) {
+    background: transparent;
+}
+
 
 /*** ----------------------------------- ***/
 /*** IDENTITÉ : PSEUDO / RANG / LIENS -- ***/
