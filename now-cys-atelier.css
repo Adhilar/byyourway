@@ -309,7 +309,8 @@ html[data-theme="light"] {
     --textColorAccent: #E1D5DF;
     --title-color: #B6A3D3;
     --border1: var(--line);
-    --font3: var(--font-question);
+    --font2: var(--font-question);
+    --font3: var(--font-title);
 }
 
 html[data-theme="light"] .preview-shell .now-character-sheet {
