@@ -55,7 +55,7 @@
     margin: 0 0 6px;
     line-height: 1.2;
     font-weight: 600;
-    font-family: 'Barlow Semi Condensed', var(--font3), Arial, sans-serif;
+    font-family: var(--font2, 'Barlow Semi Condensed'), sans-serif;
 }
 
 .now-wanted .wanted-intro p {
@@ -166,7 +166,7 @@
 
 .now-wanted .hero h1,
 .now-wanted .wanted-intro h1 {
-    font-family: 'Barlow Semi Condensed', var(--font3, Oswald), sans-serif;
+    font-family: var(--font2, 'Barlow Semi Condensed'), sans-serif;
 }
 
 .now-wanted .avatar .monogram {
