@@ -16,14 +16,16 @@
 }
 
 /* Le Règlement */
-.topicslist-img[data-topic*="-le-r"][data-topic*="glement"] {
+.topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
+.topicslist-img[data-topic^="/t17-"] {
     --now-topic-color: #C9AE7B;
     --now-topic-bg: rgba(201, 174, 123, 0.12);
     --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M7%203h12a2%202%200%200%201%202%202v2h-4V5a2%202%200%200%200-2-2M7%203a2%202%200%200%200-2%202v12H3v2a2%202%200%200%200%202%202h12a2%202%200%200%200%202-2v-2H7V5a2%202%200%200%200-2-2M10%208h5M10%2012h5%22/%3E%3C/svg%3E");
 }
 
 /* Le Guide du nouvel arrivant */
-.topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"] {
+.topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
+.topicslist-img[data-topic^="/t15-"] {
     --now-topic-color: #C9AE7B;
     --now-topic-bg: rgba(201, 174, 123, 0.12);
     --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%229%22/%3E%3Cpath%20d=%22m16%208-2.5%205.5L8%2016l2.5-5.5L16%208Z%22/%3E%3C/svg%3E");
@@ -58,7 +60,8 @@
 }
 
 /* Living in Dorhaven */
-.topicslist-img[data-topic*="-living-in-dorhaven"] {
+.topicslist-img[data-topic*="-living-in-dorhaven"],
+.topicslist-img[data-topic^="/t14-"] {
     --now-topic-color: #D4B46C;
     --now-topic-bg: rgba(212, 180, 108, 0.12);
     --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M3%2021h18M5%2021V5l7%203v13M12%2010l7%203v8M8%209v2M8%2014v2M15%2014v2%22/%3E%3C/svg%3E");
@@ -86,59 +89,111 @@
 }
 
 /* Styles communs — limités aux onze sujets ci-dessus */
-:is(
-    .topicslist-img[data-topic*="-le-contexte"],
-    .topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
-    .topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
-    .topicslist-img[data-topic*="-the-otherwhere"],
-    .topicslist-img[data-topic*="-the-art-of-magic"],
-    .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
-    .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
-    .topicslist-img[data-topic*="-living-in-dorhaven"],
-    .topicslist-img[data-topic*="-wonders-of-naecra"],
-    .topicslist-img[data-topic^="/t10-"],
-    .topicslist-img[data-topic*="-create-your-story"]
-) {
-    background: var(--now-topic-bg);
+/* ICÔNES ADMINISTRATIVES SUPPLÉMENTAIRES */
+
+/* The Naecran Atlas */
+.topicslist-img[data-topic^="/t13-"] {
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22m3%206%206-3%206%203%206-3v15l-6%203-6-3-6%203zM9%203v15M15%206v15%22/%3E%3C/svg%3E");
+}
+
+/* Archiver ou récupérer un sujet */
+.topicslist-img[data-topic^="/t16-"] {
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Crect%20x=%223%22%20y=%223%22%20width=%2218%22%20height=%225%22%20rx=%221%22/%3E%3Cpath%20d=%22M5%208v12h14V8M10%2012h4%22/%3E%3C/svg%3E");
+}
+
+/* Questions et suggestions */
+.topicslist-img[data-topic^="/t18-"] {
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M21%2011a7%207%200%200%201-7%207H9l-5%203v-5a7%207%200%200%201-1-5%208%208%200%200%201%209-8%208%208%200%200%201%209%208Z%22/%3E%3Cpath%20d=%22M9%209a3%203%200%200%201%206%200c0%202-3%202-3%204M12%2015h.01%22/%3E%3C/svg%3E");
+}
+
+/* Le Bottin des Avatars */
+.topicslist-img[data-topic^="/t19-"] {
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Crect%20x=%223%22%20y=%224%22%20width=%2218%22%20height=%2216%22%20rx=%222%22/%3E%3Ccircle%20cx=%229%22%20cy=%2210%22%20r=%222%22/%3E%3Cpath%20d=%22M5%2016c0-4%208-4%208%200M15%209h3M15%2013h3M15%2016h3%22/%3E%3C/svg%3E");
+}
+
+/* Scénarios et pré-liens */
+.topicslist-img[data-topic^="/t20-"] {
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M16%2021v-2a4%204%200%200%200-4-4H6a4%204%200%200%200-4%204v2M22%2021v-2a4%204%200%200%200-3-4M16%203a4%204%200%200%201%200%208%22/%3E%3Ccircle%20cx=%229%22%20cy=%227%22%20r=%224%22/%3E%3C/svg%3E");
+}
+
+/* Gestion de personnages */
+.topicslist-img[data-topic^="/t21-"] {
+    --now-topic-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M20.8%204.6a5.4%205.4%200%200%200-7.6%200L12%205.8l-1.2-1.2a5.4%205.4%200%200%200-7.6%207.6L12%2021l8.8-8.8a5.4%205.4%200%200%200%200-7.6Z%22/%3E%3C/svg%3E");
+}
+
+
+/* COULEURS DES SUJETS ADMINISTRATIFS */
+
+/* The Naecran Compass */
+.topicslist-img[data-topic^="/t13-"],
+.topicslist-img[data-topic^="/t14-"],
+.topicslist-img[data-topic^="/t15-"] {
+    --now-topic-color: var(--equilox);
+    --now-topic-bg: var(--rgba);
+}
+
+/* The Council Desk */
+.topicslist-img[data-topic^="/t16-"],
+.topicslist-img[data-topic^="/t17-"],
+.topicslist-img[data-topic^="/t18-"] {
+    --now-topic-color: var(--ephost);
+    --now-topic-bg: var(--rgba);
+}
+
+/* The NORA */
+.topicslist-img[data-topic^="/t19-"],
+.topicslist-img[data-topic^="/t20-"],
+.topicslist-img[data-topic^="/t21-"] {
+    --now-topic-color: var(--title-color);
+    --now-topic-bg: var(--rgba);
+}
+
+
+/* SOCLE COMMUN À TOUS LES SUJETS */
+
+.topicslist-img[data-topic] {
+    background: var(--now-topic-bg, var(--rgba));
     border-radius: 6px;
     display: grid;
     place-items: center;
+    position: relative;
 }
 
-:is(
-    .topicslist-img[data-topic*="-le-contexte"],
-    .topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
-    .topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
-    .topicslist-img[data-topic*="-the-otherwhere"],
-    .topicslist-img[data-topic*="-the-art-of-magic"],
-    .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
-    .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
-    .topicslist-img[data-topic*="-living-in-dorhaven"],
-    .topicslist-img[data-topic*="-wonders-of-naecra"],
-    .topicslist-img[data-topic^="/t10-"],
-    .topicslist-img[data-topic*="-create-your-story"]
-) img {
+/* Masquage de l'image native */
+.topicslist-img[data-topic] img {
     display: none;
 }
 
-:is(
-    .topicslist-img[data-topic*="-le-contexte"],
-    .topicslist-img[data-topic*="-le-r"][data-topic*="glement"],
-    .topicslist-img[data-topic*="-le-guide-du-nouvel-arrivant"],
-    .topicslist-img[data-topic*="-the-otherwhere"],
-    .topicslist-img[data-topic*="-the-art-of-magic"],
-    .topicslist-img[data-topic*="-the-haldh"][data-topic*="academy"],
-    .topicslist-img[data-topic*="-seven-houses"][data-topic*="the-nohne"],
-    .topicslist-img[data-topic*="-living-in-dorhaven"],
-    .topicslist-img[data-topic*="-wonders-of-naecra"],
-    .topicslist-img[data-topic^="/t10-"],
-    .topicslist-img[data-topic*="-create-your-story"]
-)::before {
+/* Pictogramme personnalisé ou générique */
+.topicslist-img[data-topic]::before {
     content: "";
     display: block;
     width: 19px;
     height: 19px;
-    background-color: var(--now-topic-color);
-    -webkit-mask: var(--now-topic-mask) center / contain no-repeat;
-    mask: var(--now-topic-mask) center / contain no-repeat;
+    background-color: var(--now-topic-color, var(--icon-color));
+    --now-topic-default-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M21%2011a8%208%200%200%201-8%208H8l-5%203v-6a8%208%200%200%201-1-5%209%209%200%200%201%2019%200Z%22/%3E%3C/svg%3E");
+    -webkit-mask: var(--now-topic-mask, var(--now-topic-default-mask)) center / contain no-repeat;
+    mask: var(--now-topic-mask, var(--now-topic-default-mask)) center / contain no-repeat;
+}
+
+
+/* ÉTATS DES SUJETS */
+
+/* Sujet non lu — à confirmer avec un second compte */
+.topicslist_row:is(.post_new, .folder_new) .topicslist-img[data-topic] {
+    box-shadow: inset 0 0 0 2px var(--accentClrDark);
+}
+
+/* Sujet verrouillé */
+.topicslist_row.folder_locked .topicslist-img[data-topic]::after {
+    content: "";
+    position: absolute;
+    right: -3px;
+    bottom: -3px;
+    width: 15px;
+    height: 15px;
+    background-color: var(--icon-color);
+    --now-topic-lock-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Crect%20x=%225%22%20y=%2211%22%20width=%2214%22%20height=%2210%22%20rx=%222%22/%3E%3Cpath%20d=%22M8%2011V7a4%204%200%200%201%208%200v4%22/%3E%3C/svg%3E");
+    -webkit-mask: var(--now-topic-lock-mask) center / contain no-repeat;
+    mask: var(--now-topic-lock-mask) center / contain no-repeat;
 }
