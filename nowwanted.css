@@ -206,15 +206,6 @@
     margin: 0 0 8px;
 }
 
-.post_message .now-wanted-model #codeBox {
-    max-width: 800px;
-}
-
-.post_message .now-wanted-model #codeBox > dd > code {
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-}
-
 @media (max-width: 550px) {
     .now-wanted .masthead {
         font-size: 17px;
