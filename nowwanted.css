@@ -192,14 +192,6 @@
 /* Les messages du mode d'emploi sont administratifs,
    les fiches des membres ne le sont pas. */
 
-.msg-admin.now-wanted-model {
-    margin: 0;
-    padding: 0;
-    background: transparent;
-    border-radius: 0;
-    min-width: 0;
-}
-
 .now-wanted-model .model-help {
     max-width: 800px;
     margin: 17px auto 5px;
