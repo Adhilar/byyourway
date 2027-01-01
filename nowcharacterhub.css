@@ -1,0 +1,177 @@
+/* =========================================
+   NOW — THE CHARACTER HUB
+========================================= */
+
+/* En-tête */
+
+.now-hub .masthead {
+    font-family: var(--font3), sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 1.6px;
+}
+
+/* Présentation et relations */
+
+.now-hub .hub-identity,
+.now-hub .hub-relation {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    min-width: 0;
+}
+
+.now-hub .hub-identity {
+    align-items: center;
+}
+
+.now-hub .hub-copy {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.now-hub .hub-identity h1 {
+    color: var(--ephost);
+    font: 600 32px/1.1 var(--font2), sans-serif;
+    text-align: left;
+    margin: 0 0 8px;
+}
+
+.now-hub .hub-identity p {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Images */
+
+.now-hub .hub-photo {
+    display: grid;
+    place-items: center;
+    flex: 0 0 84px;
+    width: 84px;
+    aspect-ratio: 5/6;
+    border: 1px solid var(--border1);
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--neutralDark);
+    color: var(--accentClrDark);
+    font-size: 11px;
+    text-align: center;
+}
+
+.now-hub .hub-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    grid-area: 1/1;
+}
+
+.now-hub .hub-photo img[src$="URL_IMAGE"] {
+    display: none;
+}
+
+.now-hub .hub-photo:has(img[src$="URL_IMAGE"])::after {
+    content: "Image facultative";
+    padding: 5px;
+    grid-area: 1/1;
+}
+
+/* Liens recherchés */
+
+.now-hub .hub-wanted {
+    margin-top: 20px;
+}
+
+.now-hub .hub-wanted h3 {
+    margin-bottom: 7px;
+}
+
+/* Relations */
+
+.now-hub .section {
+    margin-top: 24px;
+}
+
+.now-hub .hub-list {
+    display: grid;
+    gap: 10px;
+}
+
+.now-hub .hub-relation .hub-photo {
+    width: 64px;
+    flex-basis: 64px;
+    aspect-ratio: 1;
+    background: var(--neutral);
+}
+
+.now-hub .hub-relation h3 {
+    color: var(--ephost);
+    font: 600 20px/1.2 var(--font2), sans-serif;
+    margin: 0 0 3px;
+}
+
+.now-hub .hub-role {
+    color: var(--title-color);
+    font-weight: 700;
+    margin: 0 0 7px;
+    font-size: 13px;
+}
+
+.now-hub .hub-description {
+    white-space: pre-wrap;
+}
+
+.now-hub .footer {
+    margin-top: 24px;
+}
+
+/* Instructions du modèle officiel */
+
+.now-hub-help {
+    max-width: 800px;
+    margin: 17px auto 4px;
+    font-size: 13px;
+}
+
+.now-hub-help h3 {
+    font-size: 15px;
+    color: var(--ephost);
+    margin: 0 0 5px;
+}
+
+.now-hub-help p {
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 550px) {
+
+    .now-hub .masthead {
+        font-size: 17px;
+    }
+
+    .now-hub .hub-identity {
+        gap: 12px;
+    }
+
+    .now-hub .hub-identity h1 {
+        font-size: 26px;
+    }
+
+    .now-hub .hub-identity .hub-photo {
+        width: 68px;
+        flex-basis: 68px;
+    }
+
+    .now-hub .hub-relation {
+        gap: 10px;
+    }
+
+    .now-hub .hub-relation .hub-photo {
+        width: 48px;
+        flex-basis: 48px;
+    }
+}
