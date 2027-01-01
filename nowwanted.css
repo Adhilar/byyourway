@@ -167,6 +167,7 @@
 .now-wanted .hero h1,
 .now-wanted .wanted-intro h1 {
     font-family: var(--font2, 'Barlow Semi Condensed'), sans-serif;
+    text-align: left;
 }
 
 .now-wanted .avatar .monogram {
