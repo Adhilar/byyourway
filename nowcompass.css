@@ -272,3 +272,14 @@
     .now-compass .nc-name { font-size: 13px; flex: 1 1 140px; }
     .now-compass .nc-origin { font-size: 9px; padding: 3px 5px; margin-left: auto; }
 }
+
+
+/* 08 — The Naecran Atlas */
+
+.now-compass .nc-atlas-map {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: 1px solid var(--nc-border);
+}
