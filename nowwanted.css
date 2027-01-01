@@ -1,0 +1,229 @@
+/* NOW — WANTED CONNECTIONS
+   Complément de now-cys-fiche.css ; aucune dépendance JavaScript.
+   À charger après les styles de CYS.
+*/
+
+.now-wanted .wanted-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.now-wanted .wanted-title h3 {
+    margin: 0;
+}
+
+.now-wanted .wanted-status {
+    display: inline-block;
+    flex: none;
+    border-radius: 3px;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .35px;
+    background: color-mix(in srgb, var(--deep-color4) 35%, var(--neutral));
+    color: var(--elathran);
+}
+
+.now-wanted .wanted-status.reserved {
+    background: color-mix(in srgb, var(--deep-color3) 30%, var(--neutral));
+    color: var(--ephost);
+}
+
+.now-wanted .wanted-status.taken {
+    background: var(--neutralDarker);
+    color: var(--textColor);
+}
+
+.now-wanted .masthead .wanted-status {
+    margin-left: auto;
+    letter-spacing: .35px;
+}
+
+.now-wanted .wanted-intro {
+    color: var(--textColor);
+    margin: 0 0 18px;
+}
+
+.now-wanted .wanted-intro h1 {
+    font-size: 25px;
+    color: var(--ephost);
+    margin: 0 0 6px;
+    line-height: 1.2;
+    font-weight: 600;
+    font-family: 'Barlow Semi Condensed', var(--font3), Arial, sans-serif;
+}
+
+.now-wanted .wanted-intro p {
+    margin: 0;
+}
+
+.now-wanted .wanted-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 11px;
+}
+
+.now-wanted .wanted-note {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border1);
+}
+
+.now-wanted .wanted-note strong {
+    color: var(--accent, var(--ephost));
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .35px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.now-wanted .wanted-relation {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+}
+
+.now-wanted .wanted-portrait {
+    width: 64px;
+    aspect-ratio: 1;
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    background: var(--neutralDark);
+    color: var(--accentClrDark);
+    border: 1px solid var(--border1);
+    font: 11px/1.25 var(--font), sans-serif;
+    padding: 3px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.now-wanted .wanted-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.now-wanted .wanted-relation h3 {
+    margin-bottom: 2px;
+}
+
+.now-wanted .wanted-relation .wanted-role {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent, var(--ephost));
+    margin: 0 0 7px;
+}
+
+.now-wanted .section {
+    margin-top: 24px;
+}
+
+.now-wanted .footer {
+    margin-top: 24px;
+}
+
+@media (max-width: 550px) {
+    .now-wanted .masthead {
+        font-size: 14px;
+        letter-spacing: 1px;
+        flex-wrap: wrap;
+    }
+
+    .now-wanted .wanted-relation {
+        grid-template-columns: 48px minmax(0, 1fr);
+    }
+
+    .now-wanted .wanted-portrait {
+        width: 48px;
+    }
+
+    .now-wanted .inside {
+        padding: 12px;
+    }
+}
+
+/* Identité typographique — les polices sont déjà chargées par NOW. */
+
+.now-wanted .masthead {
+    font-family: var(--font3, Oswald), sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 1.6px;
+}
+
+.now-wanted .masthead .mark {
+    font-family: var(--font), sans-serif;
+}
+
+.now-wanted .hero h1,
+.now-wanted .wanted-intro h1 {
+    font-family: 'Barlow Semi Condensed', var(--font3, Oswald), sans-serif;
+}
+
+.now-wanted .avatar .monogram {
+    font-family: var(--font3, Oswald), sans-serif;
+}
+
+.now-wanted .avatar small {
+    color: var(--textColor);
+    letter-spacing: 0;
+    font-size: 12px;
+    max-width: 100%;
+    padding: 4px;
+}
+
+.now-wanted .wanted-portrait:has(img) {
+    padding: 0;
+}
+
+.now-wanted {
+    overflow-wrap: anywhere;
+}
+
+/* Les messages du mode d'emploi sont administratifs,
+   les fiches des membres ne le sont pas. */
+
+.msg-admin.now-wanted-model {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    min-width: 0;
+}
+
+.now-wanted-model .model-help {
+    max-width: 800px;
+    margin: 17px auto 5px;
+    color: var(--textColor);
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.now-wanted-model .model-help p {
+    margin: 0 0 8px;
+}
+
+.post_message .now-wanted-model #codeBox {
+    max-width: 800px;
+}
+
+.post_message .now-wanted-model #codeBox > dd > code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 550px) {
+    .now-wanted .masthead {
+        font-size: 17px;
+    }
+}
