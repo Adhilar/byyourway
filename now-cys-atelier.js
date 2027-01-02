@@ -968,12 +968,14 @@ function bindSidebar(){document.querySelectorAll('[data-chapter]').forEach(b=>b.
 function renderHome(){app.innerHTML='<div class="intro"><h1>Une nouvelle histoire t’attend.</h1><p>Crée ton personnage, à ton rythme. L’atelier adapte ses questions à ses origines, à sa nature et à son histoire.</p><section class="intro-panel"><h2>Créer un personnage</h2><p>Tu pourras interrompre la création et reprendre tes réponses plus tard.</p><button id="create" class="btn primary">Commencer l’atelier</button></section><section class="intro-panel"><h2>Mes personnages</h2>'+(book.drafts.length?'<div class="cards">'+book.drafts.map(d=>'<article class="draft"><strong>'+esc([d.data.first,d.data.last].filter(Boolean).join(' ')||'Nouveau personnage')+'</strong><p>'+esc([d.data.origin,d.data.nature].filter(Boolean).join(' · ')||'Brouillon')+'</p><div class="actions"><button class="btn smallbtn" data-resume="'+esc(d.id)+'">Reprendre</button><button class="btn smallbtn plain" data-delete="'+esc(d.id)+'">Supprimer</button></div></article>').join('')+'</div>':'<p>Aucun brouillon sur cet appareil pour le moment.</p>')+'<button id="import" class="btn smallbtn" style="margin-top:14px">Importer une sauvegarde</button></section><p class="vlabel">© Naecra Otherwhere</p></div>';document.querySelector('#create').onclick=makeDraft;document.querySelector('#import').onclick=()=>document.querySelector('#importfile').click();document.querySelectorAll('[data-resume]').forEach(b=>b.onclick=()=>resume(b.dataset.resume));document.querySelectorAll('[data-delete]').forEach(b=>b.onclick=()=>{if(confirm('Supprimer ce brouillon de cet appareil ?')){book.drafts=book.drafts.filter(d=>d.id!==b.dataset.delete);save();render();}});}
 let natureTravelReturn=false;
 // RC3.2 — répertoire vivant : consultation uniquement, sans modifier les réponses.
-const DIRECTORY_URL='https://naecra-otherwhere.forumactif.com/t14-the-dorhaven-directory';
+const DIRECTORY_URL='https://naecra-otherwhere.forumactif.com/t14-the-dorhaven-directory'; 
+const NAVIGATING_URL='https://naecra-otherwhere.forumactif.com/t15-navigating-now';
 const DIRECTORY_QUESTIONS=new Set(['cityJobs','cityPlaceFav','cityRegularPlace','pulseClubs','pulseClubProject']);
 function questionReferenceMarkup(q,d){
  const links=[];
  if(q.link&&(!q.linkWhen||q.linkWhen(d)))links.push([q.link,q.linkText]);
  if(q.id==='stageExperiences'||(DIRECTORY_QUESTIONS.has(q.id)&&known(d)))links.push([DIRECTORY_URL,'The Dorhaven Directory']);
+ if(q.id==='cityPlaceFav'&&known(d))links.push([NAVIGATING_URL,'Navigating NOW']);
  return links.length?'<p class="hint'+(links.length>1?' cys-reference-links':'')+'">'+links.map(([url,label])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>').join('')+'</p>':'';
 }
 
