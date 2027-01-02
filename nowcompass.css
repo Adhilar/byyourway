@@ -283,3 +283,142 @@
     border-radius: 5px;
     border: 1px solid var(--nc-border);
 }
+
+
+/* 09 — Navigating NOW */
+
+.now-compass .nc-nav-index {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin: 0 0 20px;
+}
+
+.now-compass .nc-nav-index a {
+    background: var(--nc-entry);
+    border: 1px solid var(--nc-border);
+    border-radius: 4px;
+    padding: 7px 10px;
+    color: var(--nc-accent);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.now-compass .nc-nav-category {
+    scroll-margin-top: 64px;
+}
+
+.now-compass .nc-nav-band {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 13px;
+    background: var(--nc-trim);
+    color: var(--nc-accent);
+    border-radius: 5px;
+}
+
+.now-compass .nc-nav-band h3 {
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .7px;
+    border: 0;
+    background: none;
+    color: inherit;
+}
+
+.now-compass .nc-nav-band small,
+.now-compass .nc-nav-forum small {
+    display: block;
+    font-size: 12px;
+    color: var(--nc-muted);
+}
+
+.now-compass .nc-nav-forum {
+    container-type: inline-size;
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--nc-border);
+}
+
+.now-compass .nc-nav-forum:last-child {
+    border-bottom: 0;
+}
+
+.now-compass .nc-nav-forum h4 {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    font-weight: 700;
+}
+
+.now-compass .nc-nav-forum h4 a {
+    color: var(--nc-accent);
+}
+
+.now-compass .nc-nav-children {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 16px;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0 0 0 13px;
+}
+
+.now-compass .nc-nav-children li {
+    display: flex;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+}
+
+.now-compass .nc-nav-children li::before {
+    content: "↳";
+    color: var(--accentClrDark);
+}
+
+.now-compass .nc-nav-children a {
+    color: var(--accentClrDark);
+}
+
+.now-compass .nc-nav-index a,
+.now-compass .nc-nav-forum a {
+    text-decoration: none;
+}
+
+.now-compass .nc-nav-index a:hover,
+.now-compass .nc-nav-forum a:hover {
+    text-decoration: underline;
+}
+
+.now-compass .nc-nav-index a:focus-visible,
+.now-compass .nc-nav-forum a:focus-visible {
+    outline: 2px solid var(--nc-accent);
+    outline-offset: 2px;
+}
+
+/* Organisation adaptative des colonnes */
+
+@container (min-width: 720px) {
+    .now-compass .nc-nav-children.nc-nav-three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@container (max-width: 420px) {
+    .now-compass .nc-nav-children {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .now-compass .nc-nav-index,
+    .now-compass .nc-nav-children {
+        grid-template-columns: 1fr;
+    }
+}
